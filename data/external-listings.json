@@ -11,7 +11,7 @@
     "listingSource": "California Outdoor Properties",
     "parcelMatchSource": "listing APN",
     "parcelMatchConfidence": "provided",
-    "notes": "Listing page also mentions APN 036-250-440 as a separate parcel. That parcel is tracked as coming soon with this page as a temporary reference; the sold badge applies only to 036-250-420."
+    "notes": "Listing page also mentions APN 036-250-440 as a separate parcel. That parcel is tracked as coming soon; the sold badge applies only to 036-250-420."
   },
   {
     "id": "redding-mls-26-3686",
@@ -38,10 +38,10 @@
     "status": "Coming Soon",
     "referenceListing": true,
     "propertyType": "land",
-    "url": "https://www.californiaoutdoorproperties.com/listing/40-acres-siskiyou-420",
+    "url": "https://www.californiaoutdoorproperties.com/propsearch-results?q=mt+shasta&ai=a5aa7017e48a1b39&psort=best&items=10&map_view=0",
     "listingSource": "California Outdoor Properties",
     "parcelMatchSource": "seller-reported upcoming listing; sibling listing mentions APN",
     "parcelMatchConfidence": "seller-reported",
-    "notes": "Not yet listed. This link is for the separate, sold APN 036-250-420; its page mentions APN 036-250-440 as another lot at an advertised $249,000. Price and acreage are from that page, not a live listing for 036-250-440. Replace with this parcel's own URL and verify its status once published."
+    "notes": "Not yet listed. This link opens the broker's Mount Shasta search, not a listing for this parcel. Price and acreage are unconfirmed."
   }
 ]
