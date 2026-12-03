@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-01T22:57:49.663Z",
-  "count": 197,
+  "generatedAt": "2026-12-03T17:19:35.880Z",
+  "count": 198,
   "listings": [
+    {
+      "mlsNumber": "20261352",
+      "title": "Lot 16 Jade Ave., Montague, CA 96064",
+      "acres": 2.5,
+      "latLng": [
+        41.656898,
+        -122.388661
+      ],
+      "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261352/Lot-16-Jade-Ave-Montague-CA-96064",
+      "assessorSearch": "https://assr.parcelquest.com/impl/SISASSR",
+      "status": "needs assessor-map confirmation"
+    },
     {
       "mlsNumber": "20261324",
       "title": "Unit 1 Lot 136 Harborview, Weed, CA 96094",
