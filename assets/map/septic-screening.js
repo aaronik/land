@@ -39,5 +39,5 @@ export function septicPopupHtml(properties) {
 
 export function septicPermitHistoryHtml(apn) {
   if (!apn) return '';
-  return `<section class="sales-history"><h4>Septic permit history</h4><p>No verified public permit history is available in this map. That does not mean there is no permit or septic system.</p><p>Enter APN <strong>${escapeHtml(apn)}</strong> and check “Septic” on the County’s <a href="${INQUIRY_URL}" target="_blank" rel="noopener noreferrer">Property Information Inquiry Form (PDF) ↗</a>, then send it to Environmental Health as directed on the form. <a href="${PROGRAM_URL}" target="_blank" rel="noopener noreferrer">County sewage disposal program ↗</a></p></section>`;
+  return `<section class="sales-history"><h4>Septic permit history</h4><p class="muted">No verified public permit history is available in this map. That does not mean there is no permit or septic system.</p><p class="source-note">Enter APN <strong>${escapeHtml(apn)}</strong> and check “Septic” on the County’s <a href="${INQUIRY_URL}" target="_blank" rel="noopener noreferrer">Property Information Inquiry Form (PDF) ↗</a>, then send it to Environmental Health as directed on the form. <a href="${PROGRAM_URL}" target="_blank" rel="noopener noreferrer">County sewage disposal program ↗</a></p></section>`;
 }

@@ -203,8 +203,8 @@ export function renderParcelUtilityEvidence(matches, retrieved) {
       if (p.system) limits.push(`${escapeHtml(p.name)}: system ${escapeHtml(p.system)}; boundary verification: ${escapeHtml(p.verification || 'Not reported')}.`);
     }
   }
-  return `<div class="utility-findings">${findings.length ? findings.map(text => `<p>${text}</p>`).join('') : '<p>No mapped utility records matched this parcel.</p>'}</div>
-    <details><summary>Coverage and limits</summary><ul>${limits.map(text => `<li>${text}</li>`).join('')}</ul>
-    <p>Boundaries can touch just one edge of a parcel. A district is not a sewer service area, and a meter or line may serve a different parcel. No match does not mean service is unavailable.</p>
-    <p>Ask the provider to confirm an active hookup or the cost and capacity for a new connection. Map records retrieved ${escapeHtml(retrieved)}.</p></details>`;
+  return `<div class="utility-findings">${findings.length ? findings.map(text => `<p>${text}</p>`).join('') : '<p class="muted">No mapped utility records matched this parcel.</p>'}</div>
+    <details><summary>Coverage and limits</summary><ul class="source-note">${limits.map(text => `<li>${text}</li>`).join('')}</ul>
+    <p class="source-note">Boundaries can touch just one edge of a parcel. A district is not a sewer service area, and a meter or line may serve a different parcel. No match does not mean service is unavailable.</p>
+    <p class="source-note">Ask the provider to confirm an active hookup or the cost and capacity for a new connection. Map records retrieved ${escapeHtml(retrieved)}.</p></details>`;
 }
