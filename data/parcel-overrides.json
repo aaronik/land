@@ -1974,6 +1974,14 @@
     "confidence": "manually verified",
     "notes": "address"
   },
+  "20261352": {
+    "apns": [
+      "039-230-020"
+    ],
+    "source": "manual override: user-verified listing APN",
+    "confidence": "manually verified",
+    "notes": "map pics"
+  },
   "MC26015313": {
     "apns": [
       "020-170-090"
