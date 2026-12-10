@@ -7,8 +7,6 @@ const { refreshExternalListings } = require('./external-listings');
 const { resolveUnmappedParcels } = require('./parcel-resolver');
 const { emptyQueue, loadJson, mergeQueue, saveJson } = require('./apn-research');
 
-let pdfjs;
-
 const root = path.resolve(__dirname, '..');
 const outFile = path.join(root, 'data', 'parcels.json');
 const overridesFile = path.join(root, 'data', 'parcel-overrides.json');
@@ -27,7 +25,7 @@ const MLS_SOURCES = [
   // Mountain Gate currently serves the county-wide CA-SISKIYOU MLS feed.
   { name: 'Coldwell Banker Mountain Gate', api: 'https://www.realtymtshasta.com/-/AjaxSearch/idx_search', site: 'https://www.realtymtshasta.com', priority: 0 }
 ];
-const TAX_PAGE = 'https://www.siskiyoucounty.gov/treasurer-taxcollector/page/tax-sale-auction';
+const TAX_PAGE = 'https://www.siskiyoucounty.gov/792/Tax-Sale-Auction';
 const GIS = 'https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Siskiyou_Parcels_Public/FeatureServer/0/query';
 const ADDRESS_GIS = 'https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/AddressPointNew/FeatureServer/9/query';
 const ROAD_GIS = 'https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Roads_Public/FeatureServer/0/query';
@@ -651,6 +649,7 @@ function externalRecords(items = EXTERNAL_LISTINGS) {
 }
 
 async function pdfText(url) {
+  const pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs');
   const bytes = new Uint8Array(await (await fetchOk(url)).arrayBuffer());
   const pdf = await pdfjs.getDocument({ data: bytes, useWorkerFetch: false, isEvalSupported: false, useSystemFonts: true }).promise;
   const pages = [];
@@ -689,11 +688,25 @@ function parseSaleRecords(text, label, sourceUrl) {
   return records;
 }
 
+function auctionSaleListLinks(html) {
+  const links = new Map();
+  const countyOrigin = new URL(TAX_PAGE).origin;
+  for (const [, href, text] of html.matchAll(/<a(?=\s)[^>]*?\shref\s*=\s*["']([^"']+)["'][^>]*>(.*?)<\/a>/gis)) {
+    const label = text.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    if (!/\bsale list\b/i.test(label) || !/(internet|re-offer)/i.test(label)) continue;
+    const url = URL.parse(href.replace(/&amp;/gi, '&'), TAX_PAGE);
+    if (!url || url.origin !== countyOrigin) continue;
+    // CivicPlus serves PDF documents by ID without requiring a .pdf extension.
+    if (!/\.pdf$/i.test(url.pathname) && !/^\/DocumentCenter\/View\/\d+(?:\/|$)/i.test(url.pathname)) continue;
+    url.hash = '';
+    links.set(url.href, { url: url.href, label });
+  }
+  return [...links.values()];
+}
+
 async function fetchAuctions() {
   const html = await (await fetchOk(TAX_PAGE)).text();
-  const links = [...html.matchAll(/<a\s+[^>]*href=["']([^"']+\.pdf)["'][^>]*>(.*?)<\/a>/gis)]
-    .map(match => ({ url: new URL(match[1], TAX_PAGE).href, label: match[2].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() }))
-    .filter(link => /sale list/i.test(link.label) && /(internet|re-offer)/i.test(link.label));
+  const links = auctionSaleListLinks(html);
   const byApn = new Map();
   for (const link of links) {
     const records = parseSaleRecords(await pdfText(link.url), link.label, link.url);
@@ -722,7 +735,6 @@ async function parcelFeatures(apns) {
 }
 
 async function main() {
-  pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs');
   console.log('Fetching MLS, sold history, and county auction sources…');
   const [homes, commercial, soldHomes, soldCommercial, auctions] = await Promise.all([
     fetchMls(), fetchMls('commercial-for-sale'), fetchMls('homes-sold'), fetchMls('commercial-sold'), fetchAuctions()
@@ -804,4 +816,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch(error => { console.error(error.stack || error); process.exit(1); });
-module.exports = { restoreArchivedResearchListings, addressStreetKey, addressStreetsEquivalent, countyStreetPoint, normalizeStreet, pointDistanceMeters, preferredUnmappedLocation, selectCountyAddressCandidate, streetCandidatesForCity, streetSimilarity };
+module.exports = { auctionSaleListLinks, fetchAuctions, restoreArchivedResearchListings, addressStreetKey, addressStreetsEquivalent, countyStreetPoint, normalizeStreet, pointDistanceMeters, preferredUnmappedLocation, selectCountyAddressCandidate, streetCandidatesForCity, streetSimilarity };
