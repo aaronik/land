@@ -125,20 +125,40 @@ function restoreArchivedResearchListings(archive, generatedAt, research = loadJs
   return archive;
 }
 
-async function fetchMlsPage(source, page, perPage = 100, listingType = 'homes-for-sale') {
-  const body = new URLSearchParams({ listingType, page, itemsPerPage: perPage, sort: 'new', locationType: 'county', location: 'Siskiyou County, CA', lotSizeMin: 0 });
-  const response = await fetchOk(source.api, {
-    method: 'POST', body,
-    headers: { Accept: 'application/json', 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8', 'X-Requested-With': 'XMLHttpRequest', Origin: source.site, Referer: `${source.site}/` }
-  });
-  return response.json();
+async function startMlsSession(source, request) {
+  if (new URL(source.api).origin !== new URL(source.site).origin) {
+    throw new Error(`${source.name}: IDX site and search endpoint must share an origin`);
+  }
+  const response = await request(`${source.site}/`, { redirect: 'error' });
+  // The public homepage issues an anonymous session. Forward only its IDX cookie,
+  // never unrelated cookies or attributes such as Path and HttpOnly.
+  const cookie = response.headers.getSetCookie()
+    .map(value => value.split(';', 1)[0].trim())
+    .find(value => /^IDXSESS=.+$/.test(value));
+  await response.body?.cancel();
+  if (!cookie) throw new Error(`${source.name}: IDX homepage did not issue an IDXSESS cookie`);
+  return cookie;
 }
 
-async function fetchMlsSource(source, listingType = 'homes-for-sale') {
+async function fetchMlsPage(source, cookie, page, listingType, request) {
+  const body = new URLSearchParams({ listingType, page, itemsPerPage: 100, sort: 'new', locationType: 'county', location: 'Siskiyou County, CA', lotSizeMin: 0 });
+  const response = await request(source.api, {
+    method: 'POST', body, redirect: 'error',
+    headers: { Accept: 'application/json', 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8', 'X-Requested-With': 'XMLHttpRequest', Origin: source.site, Referer: `${source.site}/`, Cookie: cookie }
+  });
+  try {
+    return await response.json();
+  } catch (error) {
+    if (!(error instanceof SyntaxError)) throw error;
+    throw new Error(`${source.name}: IDX returned non-JSON for ${listingType} page ${page} (HTTP ${response.status})`);
+  }
+}
+
+async function fetchMlsSource(source, cookie, listingType, request) {
   const items = [];
   let page = 1, total = null;
   while (total === null || items.length < total) {
-    const data = await fetchMlsPage(source, page++, 100, listingType);
+    const data = await fetchMlsPage(source, cookie, page++, listingType, request);
     if (!data.success) throw new Error(`${source.name}: ${data.message || 'MLS API failed'}`);
     total = Number(data.total || 0);
     items.push(...(data.listings || []).map(item => ({ ...item, source })));
@@ -154,14 +174,21 @@ function listingKey(item) {
     .join('|');
 }
 
-async function fetchMls(listingType = 'homes-for-sale') {
-  const feeds = await Promise.all(MLS_SOURCES.map(source => fetchMlsSource(source, listingType)));
+async function fetchMls(listingType, sources, request) {
+  const feeds = await Promise.all(sources.map(async ({ source, session }) =>
+    fetchMlsSource(source, await session, listingType, request)));
   const unique = new Map();
   for (const item of feeds.flat().sort((a, b) => a.source.priority - b.source.priority)) {
     const key = listingType.endsWith('-sold') ? String(item.mlsNo || item.id) : listingKey(item);
     if (!unique.has(key)) unique.set(key, item);
   }
   return [...unique.values()];
+}
+
+function fetchMlsFeeds(request = fetchOk, sources = MLS_SOURCES) {
+  const withSessions = sources.map(source => ({ source, session: startMlsSession(source, request) }));
+  return Promise.all(['homes-for-sale', 'commercial-for-sale', 'homes-sold', 'commercial-sold']
+    .map(listingType => fetchMls(listingType, withSessions, request)));
 }
 
 function explicitApn(item) {
@@ -736,9 +763,7 @@ async function parcelFeatures(apns) {
 
 async function main() {
   console.log('Fetching MLS, sold history, and county auction sources…');
-  const [homes, commercial, soldHomes, soldCommercial, auctions] = await Promise.all([
-    fetchMls(), fetchMls('commercial-for-sale'), fetchMls('homes-sold'), fetchMls('commercial-sold'), fetchAuctions()
-  ]);
+  const [[homes, commercial, soldHomes, soldCommercial], auctions] = await Promise.all([fetchMlsFeeds(), fetchAuctions()]);
   const mls = [...homes, ...commercial];
   const soldItems = [...soldHomes, ...soldCommercial];
   const firstPass = await privateRecords(mls);
@@ -816,4 +841,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch(error => { console.error(error.stack || error); process.exit(1); });
-module.exports = { auctionSaleListLinks, fetchAuctions, restoreArchivedResearchListings, addressStreetKey, addressStreetsEquivalent, countyStreetPoint, normalizeStreet, pointDistanceMeters, preferredUnmappedLocation, selectCountyAddressCandidate, streetCandidatesForCity, streetSimilarity };
+module.exports = { auctionSaleListLinks, fetchAuctions, fetchMlsFeeds, restoreArchivedResearchListings, addressStreetKey, addressStreetsEquivalent, countyStreetPoint, normalizeStreet, pointDistanceMeters, preferredUnmappedLocation, selectCountyAddressCandidate, streetCandidatesForCity, streetSimilarity };
