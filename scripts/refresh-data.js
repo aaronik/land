@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const { fetchOk } = require('./refresh-fetch');
 const { refreshExternalListings } = require('./external-listings');
+const { DEALER, HEADERS: DEALER_HEADERS, INDEX: DEALER_INDEX, mergeOutdoorListings, refreshOutdoorProperties } = require('./outdoor-properties');
 const { resolveUnmappedParcels } = require('./parcel-resolver');
 const { emptyQueue, loadJson, mergeQueue, saveJson } = require('./apn-research');
 
@@ -16,6 +17,7 @@ const reviewFile = path.join(root, 'data', 'lot-review.json');
 const resolverReportFile = path.join(root, 'data', 'parcel-resolution-report.json');
 const researchFile = path.join(root, 'data', 'apn-research.json');
 const externalListingsFile = path.join(root, 'data', 'external-listings.json');
+const outdoorPropertiesFile = path.join(root, 'data', 'outdoor-properties-siskiyou.json');
 const EXTERNAL_LISTINGS = fs.existsSync(externalListingsFile) ? JSON.parse(fs.readFileSync(externalListingsFile, 'utf8')) : [];
 const PARCEL_OVERRIDES = fs.existsSync(overridesFile) ? JSON.parse(fs.readFileSync(overridesFile, 'utf8')) : {};
 const MLS_APN_LINKS = fs.existsSync(mlsLinksFile) ? JSON.parse(fs.readFileSync(mlsLinksFile, 'utf8')) : {};
@@ -457,7 +459,7 @@ function selectCountyAddressCandidate(candidates) {
   return unique[0].point;
 }
 
-async function countyAddressPoint(item) {
+async function countyAddressPoint(item, { exact = false } = {}) {
   const address = addressParts(item);
   if (!address) return null;
   const query = async clauses => {
@@ -472,7 +474,7 @@ async function countyAddressPoint(item) {
       score: exactStreet ? 1 : streetSimilarity(item.streetAddress, countyAddress), exactStreet,
       point: feature.geometry?.x != null && feature.geometry?.y != null ? [feature.geometry.y, feature.geometry.x] : null
     };
-  }).filter(candidate => candidate.point));
+  }).filter(candidate => candidate.point && (!exact || candidate.exactStreet)));
   if (/^\d{5}$/.test(address.zip)) {
     const point = choose(await query([numberClause, `Post_Code = '${address.zip}'`]));
     if (point) return point;
@@ -484,7 +486,7 @@ async function countyAddressPoint(item) {
     const point = choose(await query([numberClause, `UPPER(MSAGComm) = '${city}'`]));
     if (point) return point;
   }
-  return choose(await query([numberClause]));
+  return exact ? null : choose(await query([numberClause]));
 }
 
 async function parcelsNearPoint(latLng, distance = 0) {
@@ -761,9 +763,37 @@ async function parcelFeatures(apns) {
   return features;
 }
 
+async function matchOutdoorParcel(candidate) {
+  const match = (apns, parcelMatchSource) => ({ apns, parcelMatchSource, parcelMatchConfidence: 'verified' });
+  if (candidate.apns.length) {
+    const rows = await parcelFeatures(candidate.apns);
+    const found = new Set(rows.map(row => normalizeApn(row.properties?.APN)));
+    return candidate.apns.every(apn => found.has(apn)) ? match(candidate.apns, 'dealer APN verified in county GIS') : null;
+  }
+  // An exact situs address can identify a single parcel, not an entire
+  // multi-parcel ranch. Require corroborating acreage before using it.
+  if (!candidate.address || !(candidate.acres > 0)) return null;
+  const point = await countyAddressPoint(candidate.address, { exact: true });
+  const parcel = await apnAtPoint(point);
+  if (!usableParcel(parcel) || !(parcel.acres > 0) || Math.abs(parcel.acres - candidate.acres) > Math.max(0.02, candidate.acres * 0.05)) return null;
+  return match([parcel.apn], 'exact county address and corroborating acreage');
+}
+
+async function fetchOutdoorPage(url) {
+  const response = await fetchOk(url, { headers: DEALER_HEADERS, redirect: 'error', signal: AbortSignal.timeout(15_000) });
+  return response.text();
+}
+
+async function refreshOutdoorSnapshot(previous) {
+  return refreshOutdoorProperties({ previous, fetchPage: fetchOutdoorPage, matchParcel: matchOutdoorParcel, manual: EXTERNAL_LISTINGS });
+}
+
 async function main() {
   console.log('Fetching MLS, sold history, and county auction sources…');
-  const [[homes, commercial, soldHomes, soldCommercial], auctions] = await Promise.all([fetchMlsFeeds(), fetchAuctions()]);
+  const previousOutdoor = loadJson(outdoorPropertiesFile, { listings: [], review: [] });
+  const [[homes, commercial, soldHomes, soldCommercial], auctions, outdoor] = await Promise.all([
+    fetchMlsFeeds(), fetchAuctions(), refreshOutdoorSnapshot(previousOutdoor)
+  ]);
   const mls = [...homes, ...commercial];
   const soldItems = [...soldHomes, ...soldCommercial];
   const firstPass = await privateRecords(mls);
@@ -784,8 +814,13 @@ async function main() {
   Object.assign(MLS_APN_LINKS, saveMlsLinks(mlsLinksFile, privateRows, generatedAt));
   const historyRows = await soldHistory(soldItems);
   Object.assign(MLS_APN_LINKS, saveMlsLinks(mlsLinksFile, [...privateRows, ...historyRows], generatedAt));
-  const checkedExternal = await refreshExternalListings(EXTERNAL_LISTINGS, async url => (await fetchOk(url)).text());
-  const externalRows = externalRecords(checkedExternal);
+  const checkedExternal = await refreshExternalListings(EXTERNAL_LISTINGS, fetchOutdoorPage);
+  const discovered = outdoor.listings.filter(item => item.advertised || item.status === 'Sold');
+  const external = [...checkedExternal, ...discovered];
+  const externalRows = [
+    ...externalRecords(external.filter(item => item.listingSource !== DEALER)),
+    ...mergeOutdoorListings(privateRows, externalRecords(external.filter(item => item.listingSource === DEALER)))
+  ];
   const soldExternalRows = externalRows.filter(record => record.status === 'Sold');
   const records = [...privateRows, ...externalRows.filter(record => record.status !== 'Sold'), ...auctions];
   const allMappedRows = [...records, ...historyRows, ...archivedRows, ...soldExternalRows];
@@ -821,13 +856,15 @@ async function main() {
     feature.properties.soldExternalListings = soldExternalRows.filter(record => record.APN === apn);
   }
   const output = {
-    generatedAt, sources: { mls: MLS_SOURCES.map(source => ({ name: source.name, api: source.api })), externalListings: EXTERNAL_LISTINGS.map(item => item.url), auctions: TAX_PAGE, parcels: GIS },
+    generatedAt, sources: { mls: MLS_SOURCES.map(source => ({ name: source.name, api: source.api })), externalListings: [...new Set([DEALER_INDEX, ...external.map(item => item.url)])], auctions: TAX_PAGE, parcels: GIS },
     counts: { mlsLandListings: mls.length, soldHistoryRecords: historyRows.length, privateMapped: privateRows.length + externalRows.length, externalListings: externalRows.length, privateUnmapped: privateData.unmapped.length, publicRecords: auctions.length, mappedParcels: features.length },
     unmappedListings: privateData.unmapped,
     type: 'FeatureCollection', features
   };
   fs.mkdirSync(path.dirname(outFile), { recursive: true });
   fs.writeFileSync(outFile, JSON.stringify(output));
+  if (outdoor !== previousOutdoor) saveJson(outdoorPropertiesFile, outdoor);
+  console.log(`${DEALER}: ${discovered.length} verified listing(s), ${outdoor.review.length} for review`);
   const lotReview = privateData.unmapped.filter(record => /\b(?:LOTS?|BLOCKS?)\s*[#-]?\s*\d+/i.test(record.title)).map(record => ({
     mlsNumber: record.mlsNumber, title: record.title, acres: record.acres, latLng: record.latLng,
     listingUrl: record.url,
@@ -841,4 +878,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch(error => { console.error(error.stack || error); process.exit(1); });
-module.exports = { auctionSaleListLinks, fetchAuctions, fetchMlsFeeds, restoreArchivedResearchListings, addressStreetKey, addressStreetsEquivalent, countyStreetPoint, normalizeStreet, pointDistanceMeters, preferredUnmappedLocation, selectCountyAddressCandidate, streetCandidatesForCity, streetSimilarity };
+module.exports = { refreshOutdoorSnapshot, auctionSaleListLinks, fetchAuctions, fetchMlsFeeds, restoreArchivedResearchListings, addressStreetKey, addressStreetsEquivalent, countyStreetPoint, normalizeStreet, pointDistanceMeters, preferredUnmappedLocation, selectCountyAddressCandidate, streetCandidatesForCity, streetSimilarity };
