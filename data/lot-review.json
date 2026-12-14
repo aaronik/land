@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T17:26:43.232Z",
-  "count": 197,
+  "generatedAt": "2026-12-14T21:23:20.773Z",
+  "count": 196,
   "listings": [
     {
       "mlsNumber": "20261324",
@@ -191,18 +191,6 @@
         -122.472112
       ],
       "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261107/Lot-23-Whitepine-St-Hornbrook-CA-96044",
-      "assessorSearch": "https://assr.parcelquest.com/impl/SISASSR",
-      "status": "needs assessor-map confirmation"
-    },
-    {
-      "mlsNumber": "20261097",
-      "title": "Unit 4 Lot 118 Lake Shore Dr., Weed, CA 96094",
-      "acres": 0.31,
-      "latLng": [
-        41.51783501888007,
-        -122.37568799450162
-      ],
-      "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261097/Unit-4-Lot-118-Lake-Shore-Dr-Weed-CA-96094",
       "assessorSearch": "https://assr.parcelquest.com/impl/SISASSR",
       "status": "needs assessor-map confirmation"
     },
