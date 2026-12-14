@@ -1,0 +1,356 @@
+{
+  "listings": [
+    {
+      "id": "california-outdoor-properties-2003-n-kidder-creek-house",
+      "title": "2003 N Kidder Creek House",
+      "url": "https://www.californiaoutdoorproperties.com/listing/2003-n-kidder-creek-house",
+      "listingSource": "California Outdoor Properties",
+      "status": "Pending",
+      "propertyType": "house",
+      "propertySubType": "Homes and Cabins",
+      "price": 429000,
+      "acres": 10.02,
+      "apns": [
+        "024-420-330"
+      ],
+      "parcelMatchSource": "exact county address and corroborating acreage",
+      "parcelMatchConfidence": "verified",
+      "advertised": true
+    },
+    {
+      "id": "california-outdoor-properties-9924-quartz-valley-home",
+      "title": "9924 Quartz Valley Home",
+      "url": "https://www.californiaoutdoorproperties.com/listing/9924-quartz-valley-home",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "house",
+      "propertySubType": "Homes and Cabins, Mountain Home For Sale",
+      "price": 459000,
+      "acres": 14.2,
+      "apns": [
+        "024-383-060"
+      ],
+      "parcelMatchSource": "exact county address and corroborating acreage",
+      "parcelMatchConfidence": "verified",
+      "advertised": true
+    },
+    {
+      "id": "california-outdoor-properties-9945-n-hwy-3",
+      "title": "9945 N Hwy 3",
+      "url": "https://www.californiaoutdoorproperties.com/listing/9945-n-hwy-3",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "commercial",
+      "propertySubType": "Commercial, Homes and Cabins, Mountain Home For Sale",
+      "price": 499000,
+      "acres": 10.87,
+      "apns": [
+        "024-121-650"
+      ],
+      "parcelMatchSource": "exact county address and corroborating acreage",
+      "parcelMatchConfidence": "verified",
+      "advertised": true
+    },
+    {
+      "id": "california-outdoor-properties-kidder-loop-cabin",
+      "title": "Kidder Loop Cabin",
+      "url": "https://www.californiaoutdoorproperties.com/listing/kidder-loop-cabin",
+      "listingSource": "California Outdoor Properties",
+      "status": "Pending",
+      "propertyType": "house",
+      "propertySubType": "Homes and Cabins, Mountain Home For Sale",
+      "price": 199000,
+      "acres": 5.56,
+      "apns": [
+        "024-602-150"
+      ],
+      "parcelMatchSource": "exact county address and corroborating acreage",
+      "parcelMatchConfidence": "verified",
+      "advertised": true
+    },
+    {
+      "id": "california-outdoor-properties-rafter-jk-bar-ranch",
+      "title": "Rafter JK Bar Ranch",
+      "url": "https://www.californiaoutdoorproperties.com/listing/rafter-jk-bar-ranch",
+      "listingSource": "California Outdoor Properties",
+      "status": "Pending",
+      "propertyType": "farm",
+      "propertySubType": "Cattle, Equestrian, Farms and Ranches, Homes and Cabins, Luxury Homes over $1,000,000",
+      "price": 1250000,
+      "acres": 101.1,
+      "apns": [
+        "039-170-110"
+      ],
+      "parcelMatchSource": "exact county address and corroborating acreage",
+      "parcelMatchConfidence": "verified",
+      "advertised": true
+    },
+    {
+      "id": "california-outdoor-properties-yreka-commercial-office-building",
+      "title": "Yreka Commercial Office Building",
+      "url": "https://www.californiaoutdoorproperties.com/listing/yreka-commercial-office-building",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "commercial",
+      "propertySubType": "Commercial",
+      "price": 220000,
+      "acres": 0.2,
+      "apns": [
+        "053-071-190"
+      ],
+      "parcelMatchSource": "exact county address and corroborating acreage",
+      "parcelMatchConfidence": "verified",
+      "advertised": true
+    }
+  ],
+  "review": [
+    {
+      "id": "california-outdoor-properties-1038-s-phillipe-house",
+      "title": "1038 S Phillipe House",
+      "url": "https://www.californiaoutdoorproperties.com/listing/1038-s-phillipe-house",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "house",
+      "propertySubType": "Homes and Cabins",
+      "price": 225000,
+      "acres": 1,
+      "apns": [],
+      "address": {
+        "streetAddress": "1038 S Phillipe Lane",
+        "city": "Montague",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-16-acre-gateway-to-etna",
+      "title": "16 Acre Gateway to Etna",
+      "url": "https://www.californiaoutdoorproperties.com/listing/16-acre-gateway-to-etna",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "commercial",
+      "propertySubType": "Bare Land, Commercial, Residential Development",
+      "price": 275000,
+      "acres": 16.16,
+      "apns": [],
+      "address": {
+        "streetAddress": "0 Highway 3",
+        "city": "Etna",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-539-acres-east-road",
+      "title": "539 acres East Road",
+      "url": "https://www.californiaoutdoorproperties.com/listing/539-acres-east-road",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "land",
+      "propertySubType": "Bare Land, Fishing and Hunting, Recreation",
+      "price": 420000,
+      "acres": 539.7,
+      "apns": [],
+      "address": {
+        "streetAddress": "0 East Rd.",
+        "city": "Fort Jones",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-carlock-street-house",
+      "title": "Carlock Street House",
+      "url": "https://www.californiaoutdoorproperties.com/listing/carlock-street-house",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "house",
+      "propertySubType": "Homes and Cabins",
+      "price": 425000,
+      "acres": 0.28,
+      "apns": [],
+      "address": {
+        "streetAddress": "119 Carlock Street",
+        "city": "Fort Jones",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-cook-and-green-ranch",
+      "title": "Cook and Green Ranch",
+      "url": "https://www.californiaoutdoorproperties.com/listing/cook-and-green-ranch",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "farm",
+      "propertySubType": "Cattle, Farms and Ranches, Homes and Cabins, Mountain Home For Sale, Recreation",
+      "price": 950000,
+      "acres": 121.7,
+      "apns": [],
+      "address": {
+        "streetAddress": "44510 State Hwy 96",
+        "city": "Seiad Valley",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-east-road-ragland-gulch-acreage",
+      "title": "East Road Ragland Gulch Acreage",
+      "url": "https://www.californiaoutdoorproperties.com/listing/east-road-ragland-gulch-acreage",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "land",
+      "propertySubType": "Bare Land, Fishing and Hunting, Recreation",
+      "price": 349000,
+      "acres": 486.8,
+      "apns": [],
+      "address": {
+        "streetAddress": "0 East Rd.",
+        "city": "Fort Jones",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-greenhorn-road-ranch",
+      "title": "Greenhorn Road Ranch",
+      "url": "https://www.californiaoutdoorproperties.com/listing/greenhorn-road-ranch",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "house",
+      "propertySubType": "Homes and Cabins, Mountain Home For Sale",
+      "price": 525000,
+      "acres": 62,
+      "apns": [],
+      "address": {
+        "streetAddress": "3211 Greenhorn Rd.",
+        "city": "Yreka",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-houghton-ranch",
+      "title": "Houghton Ranch",
+      "url": "https://www.californiaoutdoorproperties.com/listing/houghton-ranch",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "farm",
+      "propertySubType": "Bare Land, Farms and Ranches, Recreation",
+      "price": 865000,
+      "acres": 318,
+      "apns": [],
+      "address": {
+        "streetAddress": "0 Yreka Ager Rd.",
+        "city": "Yreka",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-kraus-and-sons-ranch",
+      "title": "Kraus and Sons Ranch",
+      "url": "https://www.californiaoutdoorproperties.com/listing/kraus-and-sons-ranch",
+      "listingSource": "California Outdoor Properties",
+      "status": "Pending",
+      "propertyType": "farm",
+      "propertySubType": "Cattle, Farms and Ranches",
+      "price": 1150000,
+      "acres": 318.2,
+      "apns": [],
+      "address": {
+        "streetAddress": "13317 McAdams Creek Rd.",
+        "city": "Fort Jones",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-lorenzini-ranch",
+      "title": "Lorenzini Ranch",
+      "url": "https://www.californiaoutdoorproperties.com/listing/lorenzini-ranch",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "farm",
+      "propertySubType": "Equestrian, Farms and Ranches, Homes and Cabins, Luxury Homes over $1,000,000",
+      "price": 1199000,
+      "acres": 218.6,
+      "apns": [],
+      "address": {
+        "streetAddress": "704 S. Phillipe Lane",
+        "city": "Montague",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-mt-shasta-35-acres",
+      "title": "Mt. Shasta 35 Acres",
+      "url": "https://www.californiaoutdoorproperties.com/listing/mt-shasta-35-acres",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "commercial",
+      "propertySubType": "Bare Land, Commercial",
+      "price": 725000,
+      "acres": 35,
+      "apns": [],
+      "address": null,
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-scarface-road-parcel-14",
+      "title": "Scarface Road Parcel 14",
+      "url": "https://www.californiaoutdoorproperties.com/listing/scarface-road-parcel-14",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "land",
+      "propertySubType": "Bare Land, Recreation",
+      "price": 199000,
+      "acres": 69.9,
+      "apns": [],
+      "address": {
+        "streetAddress": "000 Scarface Rd.",
+        "city": "Fort Jones",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-scarface-road-parcel-9",
+      "title": "Scarface Road Parcel 9",
+      "url": "https://www.californiaoutdoorproperties.com/listing/scarface-road-parcel-9",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "land",
+      "propertySubType": "Bare Land, Fishing and Hunting, Recreation",
+      "price": 185000,
+      "acres": 72,
+      "apns": [],
+      "address": {
+        "streetAddress": "000 Scarface Rd.",
+        "city": "Fort Jones",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    },
+    {
+      "id": "california-outdoor-properties-sutter-street-house",
+      "title": "Sutter Street House",
+      "url": "https://www.californiaoutdoorproperties.com/listing/sutter-street-house",
+      "listingSource": "California Outdoor Properties",
+      "status": "For Sale",
+      "propertyType": "house",
+      "propertySubType": "Homes and Cabins",
+      "price": 210000,
+      "acres": 0.19,
+      "apns": [],
+      "address": {
+        "streetAddress": "817 Sutter Street",
+        "city": "Yreka",
+        "zip": ""
+      },
+      "reason": "No verified Siskiyou County parcel match"
+    }
+  ]
+}
