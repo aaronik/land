@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-14T21:23:20.773Z",
-  "count": 196,
+  "generatedAt": "2026-12-17T11:10:46.181Z",
+  "count": 197,
   "listings": [
+    {
+      "mlsNumber": "20261374",
+      "title": "Lot 687 Wolverine, Montague, CA 96064",
+      "acres": 16,
+      "latLng": [
+        41.726852558525,
+        -122.44620948487768
+      ],
+      "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261374/Lot-687-Wolverine-Montague-CA-96064",
+      "assessorSearch": "https://assr.parcelquest.com/impl/SISASSR",
+      "status": "needs assessor-map confirmation"
+    },
     {
       "mlsNumber": "20261324",
       "title": "Unit 1 Lot 136 Harborview, Weed, CA 96094",
