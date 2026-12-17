@@ -15,7 +15,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -40,7 +40,7 @@
       "parcelMatchSource": "Siskiyou Association of Realtors listing tax/property ID, verified in county parcel GIS",
       "parcelMatchConfidence": "verified; explicit MLS tax ID and exact acreage match",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -65,7 +65,7 @@
       "parcelMatchSource": "evidence-backed APN research (e001, e002)",
       "parcelMatchConfidence": "high; evidence reviewed",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -90,7 +90,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T18:16:11.483Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -115,7 +115,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T18:16:11.483Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -140,7 +140,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T18:16:11.483Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -165,7 +165,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -208,7 +208,7 @@
       "parcelMatchSource": "verified assessor-map-to-gis: https://primecountry.com/property/20251159/, https://idx-photos-ihouseprd.b-cdn.net/CA-SISKIYOU/20251159/org/017.jpg?width=1600, https://services3.arcgis.com/JmPiYilyU1x5zuxM/arcgis/rest/services/Siskiyou_Parcels_Public/FeatureServer/0/query?f=pjson&where=APN%3D%27107-350-300%27&outFields=APN%2CAcres&returnGeometry=true&outSR=4326",
       "parcelMatchConfidence": "high; visual/explicit evidence reviewed",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -233,7 +233,7 @@
       "parcelMatchSource": "evidence-backed APN research (e001, e002)",
       "parcelMatchConfidence": "high; evidence reviewed",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -284,7 +284,7 @@
       "parcelMatchSource": "evidence-backed APN research (e001, e002)",
       "parcelMatchConfidence": "high; evidence reviewed",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -309,7 +309,7 @@
       "parcelMatchSource": "persisted MLS linkage: county address point",
       "parcelMatchConfidence": "programmatic",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -378,7 +378,7 @@
       "parcelMatchSource": "evidence-backed APN research (e001, e002)",
       "parcelMatchConfidence": "high; evidence reviewed",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -439,7 +439,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -499,7 +499,8 @@
       "sqft": 0,
       "yearBuilt": 0,
       "primaryPhoto": "https://idx-photos-ihouseprd.b-cdn.net/CA-SISKIYOU/20260502/org/000.jpg?width=640",
-      "mlsId": "CA-SISKIYOU"
+      "mlsId": "CA-SISKIYOU",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20260560:101-121-210": {
       "APN": "101-121-210",
@@ -515,7 +516,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -540,7 +541,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -565,7 +566,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -590,7 +591,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -615,7 +616,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -666,7 +667,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -691,7 +692,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -716,7 +717,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -741,7 +742,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -766,7 +767,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -791,7 +792,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -816,7 +817,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -841,7 +842,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -866,7 +867,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -891,7 +892,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -916,7 +917,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -941,7 +942,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -966,7 +967,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -991,7 +992,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1016,7 +1017,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1041,7 +1042,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1066,7 +1067,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1091,7 +1092,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1116,7 +1117,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1141,7 +1142,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1166,7 +1167,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1191,7 +1192,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1216,7 +1217,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1241,7 +1242,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1266,7 +1267,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1300,7 +1301,8 @@
       "sqft": 0,
       "yearBuilt": 0,
       "primaryPhoto": "https://idx-photos-ihouseprd.b-cdn.net/CA-SISKIYOU/20260679/org/000.jpg?width=640",
-      "mlsId": "CA-SISKIYOU"
+      "mlsId": "CA-SISKIYOU",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20260680:049-341-120": {
       "APN": "049-341-120",
@@ -1325,7 +1327,8 @@
       "sqft": 0,
       "yearBuilt": 0,
       "primaryPhoto": "https://idx-photos-ihouseprd.b-cdn.net/CA-SISKIYOU/20260680/org/000.jpg?width=640",
-      "mlsId": "CA-SISKIYOU"
+      "mlsId": "CA-SISKIYOU",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20260681:049-342-040": {
       "APN": "049-342-040",
@@ -1341,7 +1344,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1366,7 +1369,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1391,7 +1394,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1416,7 +1419,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1441,7 +1444,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1466,7 +1469,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1491,7 +1494,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1516,7 +1519,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1541,7 +1544,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1566,7 +1569,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1591,7 +1594,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1616,7 +1619,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1641,7 +1644,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1666,7 +1669,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1691,7 +1694,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1716,7 +1719,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1741,7 +1744,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1766,7 +1769,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1791,7 +1794,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1816,7 +1819,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1841,7 +1844,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1866,7 +1869,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1891,7 +1894,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1916,7 +1919,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1941,7 +1944,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1966,7 +1969,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -1991,7 +1994,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -2016,7 +2019,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -2041,7 +2044,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -2066,7 +2069,7 @@
       "parcelMatchSource": "user-supplied numbered McCloud aerial plat matched to county GIS topology",
       "parcelMatchConfidence": "manually verified by lot number, parcel topology, and acreage",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -2091,7 +2094,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -2116,7 +2119,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -2141,7 +2144,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -2166,7 +2169,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -2191,7 +2194,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -2216,7 +2219,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -2319,7 +2322,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-23T12:26:28.744Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -2344,7 +2347,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-23T12:26:28.744Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -2369,7 +2372,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-23T12:26:28.744Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -2394,7 +2397,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-23T12:26:28.744Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -2419,7 +2422,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-23T12:26:28.744Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -2444,7 +2447,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-29T16:01:19.426Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -2469,7 +2472,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-29T16:01:19.426Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -2494,7 +2497,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-29T16:01:19.426Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Building/Land",
@@ -2519,7 +2522,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-09-12T22:13:28.077Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -2630,7 +2633,7 @@
       "mlsNumber": "20261126",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261125:023-790-030": {
       "APN": "023-790-030",
@@ -2679,7 +2682,7 @@
       "mlsNumber": "20261124",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261123:019-480-231": {
       "APN": "019-480-231",
@@ -2703,7 +2706,7 @@
       "mlsNumber": "20261123",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20240148:016-390-170": {
       "APN": "016-390-170",
@@ -2727,7 +2730,7 @@
       "mlsNumber": "20240148",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261122:039-290-090": {
       "APN": "039-290-090",
@@ -2751,7 +2754,7 @@
       "mlsNumber": "20261122",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261121:036-050-100": {
       "APN": "036-050-100",
@@ -2800,7 +2803,7 @@
       "mlsNumber": "20261117",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261115:049-204-010": {
       "APN": "049-204-010",
@@ -2824,7 +2827,7 @@
       "mlsNumber": "20261115",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261108:057-691-110": {
       "APN": "057-691-110",
@@ -2898,7 +2901,7 @@
       "mlsNumber": "20261103",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "SN26195047:021-271-520": {
       "APN": "021-271-520",
@@ -2972,7 +2975,7 @@
       "mlsNumber": "20261100",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261099:056-061-240": {
       "APN": "056-061-240",
@@ -2996,7 +2999,7 @@
       "mlsNumber": "20261099",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261095:036-350-260": {
       "APN": "036-350-260",
@@ -3295,7 +3298,7 @@
       "mlsNumber": "20261076",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261075:036-270-060": {
       "APN": "036-270-060",
@@ -3344,7 +3347,7 @@
       "mlsNumber": "20261074",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261073:054-132-050": {
       "APN": "054-132-050",
@@ -3368,13 +3371,13 @@
       "mlsNumber": "20261073",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260143:006-420-160": {
       "APN": "006-420-160",
       "kind": "private",
       "title": "16813 Highway 96, Klamath River, CA 96050",
-      "price": 254000,
+      "price": 249000,
       "acres": 2.45,
       "status": "For Sale",
       "listingDate": "2026-02-16",
@@ -3392,7 +3395,7 @@
       "mlsNumber": "20260143",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261071:021-262-060": {
       "APN": "021-262-060",
@@ -3416,7 +3419,7 @@
       "mlsNumber": "20261071",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261070:057-571-300": {
       "APN": "057-571-300",
@@ -3465,7 +3468,7 @@
       "mlsNumber": "20261069",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261067:039-240-130": {
       "APN": "039-240-130",
@@ -3514,7 +3517,7 @@
       "mlsNumber": "20261066",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261063:013-410-230": {
       "APN": "013-410-230",
@@ -3538,7 +3541,7 @@
       "mlsNumber": "20261063",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261062:107-210-150": {
       "APN": "107-210-150",
@@ -3587,7 +3590,7 @@
       "mlsNumber": "20261060",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260971:004-420-031": {
       "APN": "004-420-031",
@@ -3611,7 +3614,7 @@
       "mlsNumber": "20260971",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250869:058-191-070": {
       "APN": "058-191-070",
@@ -3635,7 +3638,7 @@
       "mlsNumber": "20250869",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "26875859:040-240-200": {
       "APN": "040-240-200",
@@ -3684,7 +3687,7 @@
       "mlsNumber": "20260530",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261054:058-013-100": {
       "APN": "058-013-100",
@@ -3808,7 +3811,7 @@
       "mlsNumber": "20261045",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260707:023-300-530": {
       "APN": "023-300-530",
@@ -3832,7 +3835,7 @@
       "mlsNumber": "20260707",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260939:107-250-150": {
       "APN": "107-250-150",
@@ -3881,7 +3884,7 @@
       "mlsNumber": "20261034",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261030:051-222-070": {
       "APN": "051-222-070",
@@ -3930,7 +3933,7 @@
       "mlsNumber": "20261029",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261026:106-290-480": {
       "APN": "106-290-480",
@@ -3954,7 +3957,7 @@
       "mlsNumber": "20261026",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260961:059-221-020": {
       "APN": "059-221-020",
@@ -3978,7 +3981,7 @@
       "mlsNumber": "20260961",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261025:004-030-070": {
       "APN": "004-030-070",
@@ -4027,7 +4030,7 @@
       "mlsNumber": "20260749",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "OC26176689:052-223-070": {
       "APN": "052-223-070",
@@ -4076,7 +4079,7 @@
       "mlsNumber": "20260901",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261020:107-070-300": {
       "APN": "107-070-300",
@@ -4100,7 +4103,7 @@
       "mlsNumber": "20261020",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261014:054-132-070": {
       "APN": "054-132-070",
@@ -4174,7 +4177,7 @@
       "mlsNumber": "20261016",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261011:061-361-010": {
       "APN": "061-361-010",
@@ -4198,7 +4201,7 @@
       "mlsNumber": "20261011",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261010:057-771-280": {
       "APN": "057-771-280",
@@ -4222,7 +4225,7 @@
       "mlsNumber": "20261010",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "26869661:040-420-080": {
       "APN": "040-420-080",
@@ -4296,7 +4299,7 @@
       "mlsNumber": "20261005",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260353:107-200-310": {
       "APN": "107-200-310",
@@ -4345,7 +4348,7 @@
       "mlsNumber": "20261003",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261000:106-400-130": {
       "APN": "106-400-130",
@@ -4394,7 +4397,7 @@
       "mlsNumber": "20260999",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260131:013-380-030": {
       "APN": "013-380-030",
@@ -4418,7 +4421,7 @@
       "mlsNumber": "20260131",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260997:053-662-400": {
       "APN": "053-662-400",
@@ -4442,7 +4445,7 @@
       "mlsNumber": "20260997",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260996:021-121-130": {
       "APN": "021-121-130",
@@ -4466,7 +4469,7 @@
       "mlsNumber": "20260996",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260995:057-511-510": {
       "APN": "057-511-510",
@@ -4640,7 +4643,7 @@
       "mlsNumber": "20260985",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260983:021-252-410": {
       "APN": "021-252-410",
@@ -4689,7 +4692,7 @@
       "mlsNumber": "20260982",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260981:021-262-370": {
       "APN": "021-262-370",
@@ -4713,7 +4716,7 @@
       "mlsNumber": "20260981",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260980:052-062-080": {
       "APN": "052-062-080",
@@ -4762,7 +4765,7 @@
       "mlsNumber": "20260979",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260066:036-520-070": {
       "APN": "036-520-070",
@@ -4786,7 +4789,7 @@
       "mlsNumber": "20260066",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260969:049-241-050": {
       "APN": "049-241-050",
@@ -4860,7 +4863,7 @@
       "mlsNumber": "20260962",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260958:021-570-700": {
       "APN": "021-570-700",
@@ -4909,7 +4912,7 @@
       "mlsNumber": "20260946",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260945:053-103-010": {
       "APN": "053-103-010",
@@ -4933,7 +4936,7 @@
       "mlsNumber": "20260945",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260944:008-380-480": {
       "APN": "008-380-480",
@@ -5032,7 +5035,7 @@
       "mlsNumber": "20260934",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260932:055-151-010": {
       "APN": "055-151-010",
@@ -5056,7 +5059,7 @@
       "mlsNumber": "20260932",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "SN26158692:040-090-040": {
       "APN": "040-090-040",
@@ -5105,7 +5108,7 @@
       "mlsNumber": "20260930",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260926:023-790-200": {
       "APN": "023-790-200",
@@ -5129,7 +5132,7 @@
       "mlsNumber": "20260926",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260923:023-201-280": {
       "APN": "023-201-280",
@@ -5203,7 +5206,7 @@
       "mlsNumber": "20260918",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260914:053-092-020": {
       "APN": "053-092-020",
@@ -5277,7 +5280,7 @@
       "mlsNumber": "20260911",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260908:015-410-320": {
       "APN": "015-410-320",
@@ -5301,7 +5304,7 @@
       "mlsNumber": "20260908",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260906:004-050-170": {
       "APN": "004-050-170",
@@ -5325,7 +5328,7 @@
       "mlsNumber": "20260906",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260904:015-540-340": {
       "APN": "015-540-340",
@@ -5349,7 +5352,7 @@
       "mlsNumber": "20260904",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260903:107-470-480": {
       "APN": "107-470-480",
@@ -5373,7 +5376,7 @@
       "mlsNumber": "20260903",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260902:060-481-090": {
       "APN": "060-481-090",
@@ -5397,7 +5400,7 @@
       "mlsNumber": "20260902",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260562:057-463-080": {
       "APN": "057-463-080",
@@ -5421,7 +5424,7 @@
       "mlsNumber": "20260562",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260900:059-030-010": {
       "APN": "059-030-010",
@@ -5495,7 +5498,7 @@
       "mlsNumber": "20260487",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260889:041-230-190": {
       "APN": "041-230-190",
@@ -5519,7 +5522,7 @@
       "mlsNumber": "20260889",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260885:020-422-060": {
       "APN": "020-422-060",
@@ -5568,7 +5571,7 @@
       "mlsNumber": "20260884",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260880:007-590-031": {
       "APN": "007-590-031",
@@ -5617,7 +5620,7 @@
       "mlsNumber": "20260874",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251085:023-511-430": {
       "APN": "023-511-430",
@@ -5641,7 +5644,7 @@
       "mlsNumber": "20251085",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260866:107-010-140": {
       "APN": "107-010-140",
@@ -5665,7 +5668,7 @@
       "mlsNumber": "20260866",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260863:051-221-010": {
       "APN": "051-221-010",
@@ -5689,7 +5692,7 @@
       "mlsNumber": "20260863",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260859:060-511-340": {
       "APN": "060-511-340",
@@ -5713,7 +5716,7 @@
       "mlsNumber": "20260859",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260855:062-071-320": {
       "APN": "062-071-320",
@@ -5837,7 +5840,7 @@
       "mlsNumber": "20260852",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260851:028-510-330": {
       "APN": "028-510-330",
@@ -5886,7 +5889,7 @@
       "mlsNumber": "20250745",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260849:023-060-230": {
       "APN": "023-060-230",
@@ -5910,7 +5913,7 @@
       "mlsNumber": "20260849",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260415:014-150-080": {
       "APN": "014-150-080",
@@ -5984,7 +5987,7 @@
       "mlsNumber": "20260840",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260838:107-260-260": {
       "APN": "107-260-260",
@@ -6008,7 +6011,7 @@
       "mlsNumber": "20260838",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260554:102-260-260": {
       "APN": "102-260-260",
@@ -6107,7 +6110,7 @@
       "mlsNumber": "20260828",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260825:049-272-050": {
       "APN": "049-272-050",
@@ -6181,7 +6184,7 @@
       "mlsNumber": "20260821",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260812:057-151-060": {
       "APN": "057-151-060",
@@ -6230,7 +6233,8 @@
       "mlsNumber": "20260808",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "NS26131808:100-221-020": {
       "APN": "100-221-020",
@@ -6304,7 +6308,7 @@
       "mlsNumber": "20260805",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260804:024-602-150": {
       "APN": "024-602-150",
@@ -6378,7 +6382,8 @@
       "mlsNumber": "20250559",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20260791:040-290-090": {
       "APN": "040-290-090",
@@ -6427,7 +6432,7 @@
       "mlsNumber": "20251045",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260775:060-441-180": {
       "APN": "060-441-180",
@@ -6476,7 +6481,8 @@
       "mlsNumber": "20251304",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20260771:060-111-100": {
       "APN": "060-111-100",
@@ -6725,7 +6731,7 @@
       "mlsNumber": "20260553",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260751:014-690-180": {
       "APN": "014-690-180",
@@ -6799,7 +6805,7 @@
       "mlsNumber": "20221407",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260736:006-410-440": {
       "APN": "006-410-440",
@@ -6823,7 +6829,8 @@
       "mlsNumber": "20260736",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20230903:013-210-790": {
       "APN": "013-210-790",
@@ -6897,7 +6904,7 @@
       "mlsNumber": "20260708",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260699:052-112-050": {
       "APN": "052-112-050",
@@ -6921,7 +6928,7 @@
       "mlsNumber": "20260699",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260698:023-201-250": {
       "APN": "023-201-250",
@@ -6945,7 +6952,7 @@
       "mlsNumber": "20260698",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260696:108-210-390": {
       "APN": "108-210-390",
@@ -7019,7 +7026,7 @@
       "mlsNumber": "20260694",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260692:061-181-010": {
       "APN": "061-181-010",
@@ -7093,7 +7100,7 @@
       "mlsNumber": "20260688",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260673:021-263-120": {
       "APN": "021-263-120",
@@ -7242,7 +7249,7 @@
       "mlsNumber": "20240671",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250623:003-610-060": {
       "APN": "003-610-060",
@@ -7316,7 +7323,7 @@
       "mlsNumber": "20260662",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260645:103-230-120": {
       "APN": "103-230-120",
@@ -7415,7 +7422,7 @@
       "mlsNumber": "20260631",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260617:049-342-130": {
       "APN": "049-342-130",
@@ -7439,7 +7446,7 @@
       "mlsNumber": "20260617",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260616:003-620-150": {
       "APN": "003-620-150",
@@ -7463,7 +7470,7 @@
       "mlsNumber": "20260616",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "OR26110239:024-602-110": {
       "APN": "024-602-110",
@@ -7537,7 +7544,7 @@
       "mlsNumber": "20260609",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260606:008-440-360": {
       "APN": "008-440-360",
@@ -7561,7 +7568,7 @@
       "mlsNumber": "20260606",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260600:049-342-110": {
       "APN": "049-342-110",
@@ -7585,7 +7592,7 @@
       "mlsNumber": "20260600",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260599:049-342-090": {
       "APN": "049-342-090",
@@ -7609,7 +7616,7 @@
       "mlsNumber": "20260599",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260598:049-342-070": {
       "APN": "049-342-070",
@@ -7633,7 +7640,7 @@
       "mlsNumber": "20260598",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260593:003-071-500": {
       "APN": "003-071-500",
@@ -7657,7 +7664,7 @@
       "mlsNumber": "20260593",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260592:024-602-110": {
       "APN": "024-602-110",
@@ -7756,7 +7763,7 @@
       "mlsNumber": "20260581",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260580:049-342-010": {
       "APN": "049-342-010",
@@ -7780,7 +7787,7 @@
       "mlsNumber": "20260580",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260579:049-342-020": {
       "APN": "049-342-020",
@@ -7804,7 +7811,7 @@
       "mlsNumber": "20260579",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260571:057-594-460": {
       "APN": "057-594-460",
@@ -7903,7 +7910,7 @@
       "mlsNumber": "20260566",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260565:024-450-570": {
       "APN": "024-450-570",
@@ -7977,7 +7984,7 @@
       "mlsNumber": "20260548",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251216:060-153-010": {
       "APN": "060-153-010",
@@ -8126,7 +8133,7 @@
       "mlsNumber": "20260535",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260409:024-420-330": {
       "APN": "024-420-330",
@@ -8275,7 +8282,7 @@
       "mlsNumber": "20260506",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260498:022-590-340": {
       "APN": "022-590-340",
@@ -8424,7 +8431,7 @@
       "mlsNumber": "20260485",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260484:008-560-200": {
       "APN": "008-560-200",
@@ -8448,7 +8455,7 @@
       "mlsNumber": "20260484",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260480:013-670-120": {
       "APN": "013-670-120",
@@ -8547,7 +8554,7 @@
       "mlsNumber": "20260002",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "SN26086617:062-122-590": {
       "APN": "062-122-590",
@@ -8646,7 +8653,7 @@
       "mlsNumber": "20250451",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260461:021-211-200": {
       "APN": "021-211-200",
@@ -8745,7 +8752,7 @@
       "mlsNumber": "20260439",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260431:008-580-090": {
       "APN": "008-580-090",
@@ -8919,7 +8926,7 @@
       "mlsNumber": "20260400",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260398:103-430-030": {
       "APN": "103-430-030",
@@ -8943,7 +8950,7 @@
       "mlsNumber": "20260398",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260396:036-531-061": {
       "APN": "036-531-061",
@@ -8992,7 +8999,7 @@
       "mlsNumber": "20251144",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250336:021-760-280": {
       "APN": "021-760-280",
@@ -9016,7 +9023,7 @@
       "mlsNumber": "20250336",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250335:021-760-270": {
       "APN": "021-760-270",
@@ -9040,7 +9047,7 @@
       "mlsNumber": "20250335",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250334:021-760-260": {
       "APN": "021-760-260",
@@ -9064,7 +9071,7 @@
       "mlsNumber": "20250334",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250333:021-760-230": {
       "APN": "021-760-230",
@@ -9088,7 +9095,7 @@
       "mlsNumber": "20250333",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250332:021-760-200": {
       "APN": "021-760-200",
@@ -9112,7 +9119,7 @@
       "mlsNumber": "20250332",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250330:021-760-110": {
       "APN": "021-760-110",
@@ -9136,7 +9143,7 @@
       "mlsNumber": "20250330",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250329:021-760-050": {
       "APN": "021-760-050",
@@ -9160,7 +9167,7 @@
       "mlsNumber": "20250329",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250328:021-760-030": {
       "APN": "021-760-030",
@@ -9184,7 +9191,7 @@
       "mlsNumber": "20250328",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250327:021-760-020": {
       "APN": "021-760-020",
@@ -9208,7 +9215,7 @@
       "mlsNumber": "20250327",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250322:021-750-270": {
       "APN": "021-750-270",
@@ -9232,7 +9239,7 @@
       "mlsNumber": "20250322",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250321:021-750-260": {
       "APN": "021-750-260",
@@ -9256,7 +9263,7 @@
       "mlsNumber": "20250321",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250320:021-750-090": {
       "APN": "021-750-090",
@@ -9280,7 +9287,7 @@
       "mlsNumber": "20250320",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250319:021-750-030": {
       "APN": "021-750-030",
@@ -9304,7 +9311,7 @@
       "mlsNumber": "20250319",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250318:021-750-250": {
       "APN": "021-750-250",
@@ -9328,7 +9335,7 @@
       "mlsNumber": "20250318",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260384:104-150-150": {
       "APN": "104-150-150",
@@ -9377,7 +9384,8 @@
       "mlsNumber": "20260376",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20250510:021-280-250": {
       "APN": "021-280-250",
@@ -9401,7 +9409,7 @@
       "mlsNumber": "20250510",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250510:021-280-330": {
       "APN": "021-280-330",
@@ -9425,7 +9433,7 @@
       "mlsNumber": "20250510",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260375:058-022-080": {
       "APN": "058-022-080",
@@ -9474,7 +9482,7 @@
       "mlsNumber": "20260369",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260367:037-100-310": {
       "APN": "037-100-310",
@@ -9498,7 +9506,7 @@
       "mlsNumber": "20260367",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260354:107-320-140": {
       "APN": "107-320-140",
@@ -9672,7 +9680,7 @@
       "mlsNumber": "20260320",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260314:057-162-040": {
       "APN": "057-162-040",
@@ -9771,7 +9779,7 @@
       "mlsNumber": "20260303",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260289:036-040-210": {
       "APN": "036-040-210",
@@ -9795,7 +9803,7 @@
       "mlsNumber": "20260289",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260283:021-071-040": {
       "APN": "021-071-040",
@@ -9844,7 +9852,7 @@
       "mlsNumber": "20260281",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260273:022-200-280": {
       "APN": "022-200-280",
@@ -9868,7 +9876,7 @@
       "mlsNumber": "20260273",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260268:037-190-330": {
       "APN": "037-190-330",
@@ -9892,7 +9900,7 @@
       "mlsNumber": "20260268",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260265:106-050-230": {
       "APN": "106-050-230",
@@ -9941,7 +9949,7 @@
       "mlsNumber": "20241124",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20241124:036-550-101": {
       "APN": "036-550-101",
@@ -9965,7 +9973,7 @@
       "mlsNumber": "20241124",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20240890:021-242-100": {
       "APN": "021-242-100",
@@ -9989,7 +9997,7 @@
       "mlsNumber": "20240890",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260231:104-310-450": {
       "APN": "104-310-450",
@@ -10013,7 +10021,7 @@
       "mlsNumber": "20260231",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260224:103-150-250": {
       "APN": "103-150-250",
@@ -10037,7 +10045,7 @@
       "mlsNumber": "20260224",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260199:037-400-180": {
       "APN": "037-400-180",
@@ -10061,7 +10069,7 @@
       "mlsNumber": "20260199",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260198:106-080-450": {
       "APN": "106-080-450",
@@ -10085,7 +10093,7 @@
       "mlsNumber": "20260198",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260195:035-071-220": {
       "APN": "035-071-220",
@@ -10109,7 +10117,7 @@
       "mlsNumber": "20260195",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260182:021-520-380": {
       "APN": "021-520-380",
@@ -10183,7 +10191,7 @@
       "mlsNumber": "20260160",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "SN26039272:053-481-290": {
       "APN": "053-481-290",
@@ -10332,7 +10340,7 @@
       "mlsNumber": "20260097",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260093:039-310-030": {
       "APN": "039-310-030",
@@ -10356,7 +10364,7 @@
       "mlsNumber": "20260093",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260092:039-310-020": {
       "APN": "039-310-020",
@@ -10380,7 +10388,7 @@
       "mlsNumber": "20260092",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "MC26015313:020-170-090": {
       "APN": "020-170-090",
@@ -10454,7 +10462,7 @@
       "mlsNumber": "20260013",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260006:031-020-260": {
       "APN": "031-020-260",
@@ -10478,7 +10486,7 @@
       "mlsNumber": "20260006",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251336:053-501-280": {
       "APN": "053-501-280",
@@ -10502,7 +10510,8 @@
       "mlsNumber": "20251336",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20251323:055-161-320": {
       "APN": "055-161-320",
@@ -10551,7 +10560,8 @@
       "mlsNumber": "20251314",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20251293:102-270-060": {
       "APN": "102-270-060",
@@ -10575,8 +10585,7 @@
       "mlsNumber": "20251293",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-03T17:19:35.880Z",
-      "disappearedAt": "2026-12-14T06:02:57.533Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251292:107-090-490": {
       "APN": "107-090-490",
@@ -10625,7 +10634,7 @@
       "mlsNumber": "20251260",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251260:028-020-210": {
       "APN": "028-020-210",
@@ -10649,7 +10658,7 @@
       "mlsNumber": "20251260",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251253:016-030-280": {
       "APN": "016-030-280",
@@ -10673,7 +10682,7 @@
       "mlsNumber": "20251253",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251247:060-463-100": {
       "APN": "060-463-100",
@@ -10697,7 +10706,7 @@
       "mlsNumber": "20251247",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251238:037-380-070": {
       "APN": "037-380-070",
@@ -10721,7 +10730,7 @@
       "mlsNumber": "20251238",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "SN25251902:056-051-020": {
       "APN": "056-051-020",
@@ -10820,7 +10829,7 @@
       "mlsNumber": "20251201",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251198:019-661-260": {
       "APN": "019-661-260",
@@ -10919,7 +10928,7 @@
       "mlsNumber": "20251142",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251138:008-481-020": {
       "APN": "008-481-020",
@@ -10943,7 +10952,7 @@
       "mlsNumber": "20251138",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "SN25224181:054-081-090": {
       "APN": "054-081-090",
@@ -11067,7 +11076,8 @@
       "mlsNumber": "20251100",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20251083:003-650-450": {
       "APN": "003-650-450",
@@ -11091,7 +11101,7 @@
       "mlsNumber": "20251083",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251079:039-170-110": {
       "APN": "039-170-110",
@@ -11165,7 +11175,7 @@
       "mlsNumber": "20251034",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251025:057-203-040": {
       "APN": "057-203-040",
@@ -11189,7 +11199,7 @@
       "mlsNumber": "20251025",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251006:037-400-370": {
       "APN": "037-400-370",
@@ -11213,7 +11223,7 @@
       "mlsNumber": "20251006",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250991:004-450-471": {
       "APN": "004-450-471",
@@ -11237,7 +11247,7 @@
       "mlsNumber": "20250991",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250927:021-760-170": {
       "APN": "021-760-170",
@@ -11261,7 +11271,7 @@
       "mlsNumber": "20250927",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250877:028-520-200": {
       "APN": "028-520-200",
@@ -11360,7 +11370,7 @@
       "mlsNumber": "20230695",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250768:057-631-070": {
       "APN": "057-631-070",
@@ -11384,7 +11394,7 @@
       "mlsNumber": "20250768",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250617:021-680-010": {
       "APN": "021-680-010",
@@ -11433,7 +11443,7 @@
       "mlsNumber": "20250484",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250471:003-400-780": {
       "APN": "003-400-780",
@@ -11457,7 +11467,7 @@
       "mlsNumber": "20250471",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250405:022-180-290": {
       "APN": "022-180-290",
@@ -11506,7 +11516,7 @@
       "mlsNumber": "20250125",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T04:24:58.848Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "PW24244396:055-021-150": {
       "APN": "055-021-150",
@@ -11605,7 +11615,7 @@
       "mlsNumber": "20240386",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-15T16:01:24.940Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260207:059-301-050": {
       "APN": "059-301-050",
@@ -11850,7 +11860,7 @@
       "mlsNumber": "20261135",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-17T20:49:05.340Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260570:020-030-210": {
       "APN": "020-030-210",
@@ -11899,7 +11909,7 @@
       "mlsNumber": "20261131",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-17T20:49:05.340Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261048:058-102-250": {
       "APN": "058-102-250",
@@ -11923,7 +11933,7 @@
       "mlsNumber": "20261048",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-17T20:49:05.340Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260269:030-380-390": {
       "APN": "030-380-390",
@@ -11947,7 +11957,7 @@
       "mlsNumber": "20260269",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-17T20:49:05.340Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "SN25121002:060-442-080": {
       "APN": "060-442-080",
@@ -11996,7 +12006,7 @@
       "mlsNumber": "20261150",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-22T16:03:58.724Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261149:057-750-240": {
       "APN": "057-750-240",
@@ -12045,7 +12055,7 @@
       "mlsNumber": "20261146",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-22T16:03:58.724Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261145:061-051-100": {
       "APN": "061-051-100",
@@ -12069,7 +12079,7 @@
       "mlsNumber": "20261145",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-22T16:03:58.724Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261144:053-191-100": {
       "APN": "053-191-100",
@@ -12093,7 +12103,7 @@
       "mlsNumber": "20261144",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-22T16:03:58.724Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261142:052-013-030": {
       "APN": "052-013-030",
@@ -12117,7 +12127,7 @@
       "mlsNumber": "20261142",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-22T16:03:58.724Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261139:037-110-260": {
       "APN": "037-110-260",
@@ -12141,7 +12151,7 @@
       "mlsNumber": "20261139",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-22T16:03:58.724Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261132:011-460-030": {
       "APN": "011-460-030",
@@ -12165,7 +12175,7 @@
       "mlsNumber": "20261132",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-22T16:03:58.724Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261130:057-482-010": {
       "APN": "057-482-010",
@@ -12189,7 +12199,7 @@
       "mlsNumber": "20261130",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-22T16:03:58.724Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250604:060-442-080": {
       "APN": "060-442-080",
@@ -12263,7 +12273,7 @@
       "mlsNumber": "20251090",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-24T18:30:30.321Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261155:107-470-040": {
       "APN": "107-470-040",
@@ -12287,7 +12297,7 @@
       "mlsNumber": "20261155",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-24T18:30:30.321Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "NDP2608877:041-040-400": {
       "APN": "041-040-400",
@@ -12336,7 +12346,7 @@
       "mlsNumber": "20261154",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-24T18:30:30.321Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261114:061-231-040": {
       "APN": "061-231-040",
@@ -12360,7 +12370,7 @@
       "mlsNumber": "20261114",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-24T18:30:30.321Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260972:008-481-110": {
       "APN": "008-481-110",
@@ -12409,7 +12419,7 @@
       "mlsNumber": "20260840",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-24T18:30:30.321Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260922:013-660-070": {
       "APN": "013-660-070",
@@ -12433,7 +12443,7 @@
       "mlsNumber": "20260922",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-24T18:30:30.321Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261173:014-640-080": {
       "APN": "014-640-080",
@@ -12457,7 +12467,7 @@
       "mlsNumber": "20261173",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-28T18:26:43.618Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "SN26203560:053-191-100": {
       "APN": "053-191-100",
@@ -12506,7 +12516,7 @@
       "mlsNumber": "20261169",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-28T18:26:43.618Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261166:061-361-010": {
       "APN": "061-361-010",
@@ -12530,7 +12540,7 @@
       "mlsNumber": "20261166",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-28T18:26:43.618Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261164:021-660-120": {
       "APN": "021-660-120",
@@ -12579,7 +12589,7 @@
       "mlsNumber": "20261160",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-28T18:26:43.618Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261157:106-040-330": {
       "APN": "106-040-330",
@@ -12628,7 +12638,7 @@
       "mlsNumber": "20260605",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-28T18:26:43.618Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260605:106-440-160": {
       "APN": "106-440-160",
@@ -12652,7 +12662,7 @@
       "mlsNumber": "20260605",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-28T18:26:43.618Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260238:106-380-060": {
       "APN": "106-380-060",
@@ -12676,7 +12686,7 @@
       "mlsNumber": "20260238",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-09-28T18:26:43.618Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261180:024-383-060": {
       "APN": "024-383-060",
@@ -12700,7 +12710,7 @@
       "mlsNumber": "20261180",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261179:039-390-110": {
       "APN": "039-390-110",
@@ -12724,7 +12734,7 @@
       "mlsNumber": "20261179",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261178:107-210-260": {
       "APN": "107-210-260",
@@ -12748,7 +12758,7 @@
       "mlsNumber": "20261178",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261177:014-583-460": {
       "APN": "014-583-460",
@@ -12772,7 +12782,7 @@
       "mlsNumber": "20261177",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261175:107-170-110": {
       "APN": "107-170-110",
@@ -12796,7 +12806,7 @@
       "mlsNumber": "20261175",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261171:021-530-060": {
       "APN": "021-530-060",
@@ -12820,7 +12830,7 @@
       "mlsNumber": "20261171",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261170:060-282-050": {
       "APN": "060-282-050",
@@ -12844,7 +12854,7 @@
       "mlsNumber": "20261170",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261170:060-282-060": {
       "APN": "060-282-060",
@@ -12868,7 +12878,7 @@
       "mlsNumber": "20261170",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261134:019-710-440": {
       "APN": "019-710-440",
@@ -12892,7 +12902,7 @@
       "mlsNumber": "20261134",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261105:059-273-150": {
       "APN": "059-273-150",
@@ -12916,7 +12926,7 @@
       "mlsNumber": "20261105",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261102:021-271-520": {
       "APN": "021-271-520",
@@ -12965,7 +12975,7 @@
       "mlsNumber": "20261085",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260878:053-093-100": {
       "APN": "053-093-100",
@@ -12989,7 +12999,7 @@
       "mlsNumber": "20260878",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260154:062-122-190": {
       "APN": "062-122-190",
@@ -13013,7 +13023,7 @@
       "mlsNumber": "20260154",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "SN26160022:013-030-031": {
       "APN": "013-030-031",
@@ -13057,7 +13067,7 @@
       "mlsNumber": "20261191",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-01T18:54:37.217Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261195:021-232-680": {
       "APN": "021-232-680",
@@ -13106,7 +13116,7 @@
       "mlsNumber": "20261194",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-03T15:44:36.105Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261193:039-380-060": {
       "APN": "039-380-060",
@@ -13130,7 +13140,7 @@
       "mlsNumber": "20261193",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-03T15:44:36.105Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261192:060-171-140": {
       "APN": "060-171-140",
@@ -13179,7 +13189,7 @@
       "mlsNumber": "20260214",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-03T15:44:36.105Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261200:103-170-400": {
       "APN": "103-170-400",
@@ -13203,7 +13213,7 @@
       "mlsNumber": "20261200",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-06T15:44:53.052Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261208:060-442-080": {
       "APN": "060-442-080",
@@ -13302,7 +13312,7 @@
       "mlsNumber": "20261203",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-08T19:23:45.728Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260531:030-511-200": {
       "APN": "030-511-200",
@@ -13401,7 +13411,7 @@
       "mlsNumber": "20261217",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-10T16:43:57.924Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261216:021-140-160": {
       "APN": "021-140-160",
@@ -13450,7 +13460,7 @@
       "mlsNumber": "20261209",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-10T16:43:57.924Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261183:036-400-110": {
       "APN": "036-400-110",
@@ -13474,7 +13484,7 @@
       "mlsNumber": "20261183",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-10T16:43:57.924Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261219:060-084-010": {
       "APN": "060-084-010",
@@ -13548,7 +13558,7 @@
       "mlsNumber": "20261226",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-15T16:05:53.839Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261225:104-300-360": {
       "APN": "104-300-360",
@@ -13597,7 +13607,7 @@
       "mlsNumber": "20261224",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-15T16:05:53.839Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261230:013-251-070": {
       "APN": "013-251-070",
@@ -13621,13 +13631,13 @@
       "mlsNumber": "20261230",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-16T16:45:43.813Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261228:036-240-170": {
       "APN": "036-240-170",
       "kind": "private",
       "title": "1934 S Old Stage Rd #20, Mount Shasta, CA 96067",
-      "price": 68000,
+      "price": 62000,
       "acres": null,
       "status": "For Sale",
       "listingDate": "2026-10-15",
@@ -13645,7 +13655,7 @@
       "mlsNumber": "20261228",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-16T16:45:43.813Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260190:008-380-430": {
       "APN": "008-380-430",
@@ -13669,7 +13679,7 @@
       "mlsNumber": "20260190",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-16T16:45:43.813Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261232:008-481-420": {
       "APN": "008-481-420",
@@ -13693,7 +13703,7 @@
       "mlsNumber": "20261232",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-17T15:42:18.914Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261231:036-120-100": {
       "APN": "036-120-100",
@@ -13767,7 +13777,7 @@
       "mlsNumber": "20261242",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-19T18:15:16.924Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261236:021-570-150": {
       "APN": "021-570-150",
@@ -13816,7 +13826,8 @@
       "mlsNumber": "20261249",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20261248:019-680-340": {
       "APN": "019-680-340",
@@ -13840,13 +13851,13 @@
       "mlsNumber": "20261248",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261247:058-181-070": {
       "APN": "058-181-070",
       "kind": "private",
       "title": "6124 Dunsmuir Avenue, Dunsmuir, CA 96025",
-      "price": 149000,
+      "price": 134000,
       "acres": 0.11,
       "status": "For Sale",
       "listingDate": "2026-10-19",
@@ -13864,7 +13875,7 @@
       "mlsNumber": "20261247",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261245:106-010-560": {
       "APN": "106-010-560",
@@ -13888,7 +13899,7 @@
       "mlsNumber": "20261245",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261244:060-393-140": {
       "APN": "060-393-140",
@@ -13912,7 +13923,7 @@
       "mlsNumber": "20261244",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261234:102-200-200": {
       "APN": "102-200-200",
@@ -13936,7 +13947,7 @@
       "mlsNumber": "20261234",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250767:037-260-490": {
       "APN": "037-260-490",
@@ -13960,7 +13971,7 @@
       "mlsNumber": "20250767",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250767:037-260-190": {
       "APN": "037-260-190",
@@ -13984,7 +13995,7 @@
       "mlsNumber": "20250767",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250767:037-260-200": {
       "APN": "037-260-200",
@@ -14008,7 +14019,7 @@
       "mlsNumber": "20250767",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250767:037-260-500": {
       "APN": "037-260-500",
@@ -14032,7 +14043,7 @@
       "mlsNumber": "20250767",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261036:102-350-140": {
       "APN": "102-350-140",
@@ -14056,7 +14067,7 @@
       "mlsNumber": "20261036",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260993:102-120-100": {
       "APN": "102-120-100",
@@ -14080,7 +14091,8 @@
       "mlsNumber": "20260993",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20260046:102-370-150": {
       "APN": "102-370-150",
@@ -14104,7 +14116,7 @@
       "mlsNumber": "20260046",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250620:104-370-090": {
       "APN": "104-370-090",
@@ -14128,7 +14140,7 @@
       "mlsNumber": "20250620",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261201:062-041-620": {
       "APN": "062-041-620",
@@ -14152,7 +14164,7 @@
       "mlsNumber": "20261201",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261141:057-191-070": {
       "APN": "057-191-070",
@@ -14176,7 +14188,7 @@
       "mlsNumber": "20261141",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251195:054-063-080": {
       "APN": "054-063-080",
@@ -14200,7 +14212,7 @@
       "mlsNumber": "20251195",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260132:058-082-090": {
       "APN": "058-082-090",
@@ -14224,7 +14236,7 @@
       "mlsNumber": "20260132",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260877:061-361-100": {
       "APN": "061-361-100",
@@ -14248,7 +14260,7 @@
       "mlsNumber": "20260877",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260868:014-680-430": {
       "APN": "014-680-430",
@@ -14272,7 +14284,7 @@
       "mlsNumber": "20260868",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260858:057-312-050": {
       "APN": "057-312-050",
@@ -14296,7 +14308,7 @@
       "mlsNumber": "20260858",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20250149:038-410-121": {
       "APN": "038-410-121",
@@ -14320,7 +14332,7 @@
       "mlsNumber": "20250149",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260801:062-011-120": {
       "APN": "062-011-120",
@@ -14344,7 +14356,7 @@
       "mlsNumber": "20260801",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260799:054-042-040": {
       "APN": "054-042-040",
@@ -14368,7 +14380,7 @@
       "mlsNumber": "20260799",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260752:060-441-180": {
       "APN": "060-441-180",
@@ -14442,7 +14454,7 @@
       "mlsNumber": "20260633",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260159:016-401-030": {
       "APN": "016-401-030",
@@ -14466,7 +14478,7 @@
       "mlsNumber": "20260159",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260114:030-350-290": {
       "APN": "030-350-290",
@@ -14490,7 +14502,7 @@
       "mlsNumber": "20260114",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-20T16:49:33.832Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261243:060-541-300": {
       "APN": "060-541-300",
@@ -14514,7 +14526,7 @@
       "mlsNumber": "20261243",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-22T03:53:54.266Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261259:053-672-430": {
       "APN": "053-672-430",
@@ -14538,7 +14550,7 @@
       "mlsNumber": "20261259",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-25T09:18:24.788Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261258:061-361-010": {
       "APN": "061-361-010",
@@ -14562,7 +14574,7 @@
       "mlsNumber": "20261258",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-25T09:18:24.788Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261260:103-240-030": {
       "APN": "103-240-030",
@@ -14586,7 +14598,7 @@
       "mlsNumber": "20261260",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-26T10:23:25.306Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261262:060-481-030": {
       "APN": "060-481-030",
@@ -14635,7 +14647,7 @@
       "mlsNumber": "20261261",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-27T16:04:10.471Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261257:037-380-240": {
       "APN": "037-380-240",
@@ -14659,7 +14671,7 @@
       "mlsNumber": "20261257",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-27T16:04:10.471Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251027:019-021-150": {
       "APN": "019-021-150",
@@ -14683,7 +14695,7 @@
       "mlsNumber": "20251027",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-29T11:02:26.180Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251031:051-011-020": {
       "APN": "051-011-020",
@@ -14707,7 +14719,7 @@
       "mlsNumber": "20251031",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-29T11:02:26.180Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261263:107-040-340": {
       "APN": "107-040-340",
@@ -14731,7 +14743,7 @@
       "mlsNumber": "20261263",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-29T11:02:26.180Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261265:060-433-140": {
       "APN": "060-433-140",
@@ -14755,7 +14767,7 @@
       "mlsNumber": "20261265",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-29T11:02:26.180Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261268:062-091-200": {
       "APN": "062-091-200",
@@ -14779,7 +14791,7 @@
       "mlsNumber": "20261268",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-10-30T11:03:47.830Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261277:060-021-020": {
       "APN": "060-021-020",
@@ -14803,7 +14815,7 @@
       "mlsNumber": "20261277",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-02T12:45:17.953Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261276:008-380-480": {
       "APN": "008-380-480",
@@ -14827,7 +14839,7 @@
       "mlsNumber": "20261276",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-02T12:45:17.953Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261269:057-750-120": {
       "APN": "057-750-120",
@@ -14901,7 +14913,7 @@
       "mlsNumber": "20261280",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-04T12:24:23.205Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261279:013-011-090": {
       "APN": "013-011-090",
@@ -14925,7 +14937,7 @@
       "mlsNumber": "20261279",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-04T12:24:23.205Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261278:058-103-030": {
       "APN": "058-103-030",
@@ -14949,7 +14961,7 @@
       "mlsNumber": "20261278",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-04T12:24:23.205Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261275:060-381-240": {
       "APN": "060-381-240",
@@ -14973,7 +14985,7 @@
       "mlsNumber": "20261275",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-04T12:24:23.205Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261274:060-381-270": {
       "APN": "060-381-270",
@@ -14997,7 +15009,7 @@
       "mlsNumber": "20261274",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-04T12:24:23.205Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261284:036-030-190": {
       "APN": "036-030-190",
@@ -15046,7 +15058,7 @@
       "mlsNumber": "20261283",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-05T12:38:49.104Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261292:104-120-060": {
       "APN": "104-120-060",
@@ -15070,7 +15082,7 @@
       "mlsNumber": "20261292",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-06T12:21:15.711Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261291:013-670-090": {
       "APN": "013-670-090",
@@ -15119,7 +15131,7 @@
       "mlsNumber": "20261290",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-06T12:21:15.711Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261288:014-361-220": {
       "APN": "014-361-220",
@@ -15143,7 +15155,7 @@
       "mlsNumber": "20261288",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-06T12:21:15.711Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261286:031-350-050": {
       "APN": "031-350-050",
@@ -15167,7 +15179,7 @@
       "mlsNumber": "20261286",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-06T12:21:15.711Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261285:021-071-200": {
       "APN": "021-071-200",
@@ -15191,7 +15203,7 @@
       "mlsNumber": "20261285",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-06T12:21:15.711Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261301:107-030-140": {
       "APN": "107-030-140",
@@ -15215,7 +15227,7 @@
       "mlsNumber": "20261301",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-09T21:43:22.831Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261299:062-071-320": {
       "APN": "062-071-320",
@@ -15239,7 +15251,7 @@
       "mlsNumber": "20261299",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-09T21:43:22.831Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261298:107-240-110": {
       "APN": "107-240-110",
@@ -15263,7 +15275,7 @@
       "mlsNumber": "20261298",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-09T21:43:22.831Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261297:060-561-050": {
       "APN": "060-561-050",
@@ -15287,13 +15299,13 @@
       "mlsNumber": "20261297",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-09T21:43:22.831Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261296:004-450-211": {
       "APN": "004-450-211",
       "kind": "private",
       "title": "15738 Patricia, Montague, CA 96064",
-      "price": 275000,
+      "price": 225000,
       "acres": 0.58,
       "status": "For Sale",
       "listingDate": "2026-11-07",
@@ -15311,7 +15323,7 @@
       "mlsNumber": "20261296",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-09T21:43:22.831Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261289:037-190-100": {
       "APN": "037-190-100",
@@ -15385,7 +15397,7 @@
       "mlsNumber": "20261287",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-09T21:43:22.831Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261287:003-660-130": {
       "APN": "003-660-130",
@@ -15409,7 +15421,7 @@
       "mlsNumber": "20261287",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-09T21:43:22.831Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261287:003-660-100": {
       "APN": "003-660-100",
@@ -15433,7 +15445,7 @@
       "mlsNumber": "20261287",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-09T21:43:22.831Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261287:003-660-140": {
       "APN": "003-660-140",
@@ -15457,7 +15469,7 @@
       "mlsNumber": "20261287",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-09T21:43:22.831Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261304:055-051-120": {
       "APN": "055-051-120",
@@ -15481,7 +15493,7 @@
       "mlsNumber": "20261304",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-10T12:54:05.548Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261303:053-291-040": {
       "APN": "053-291-040",
@@ -15505,13 +15517,13 @@
       "mlsNumber": "20261303",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-10T12:54:05.548Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261306:039-220-060": {
       "APN": "039-220-060",
       "kind": "private",
       "title": "11225 Quartz Ave, Montague, CA 96064",
-      "price": 125000,
+      "price": 118750,
       "acres": 2.53,
       "status": "For Sale",
       "listingDate": "2026-11-11",
@@ -15529,7 +15541,7 @@
       "mlsNumber": "20261306",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-12T13:03:55.795Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261305:053-235-070": {
       "APN": "053-235-070",
@@ -15578,7 +15590,7 @@
       "mlsNumber": "20261312",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-13T12:29:10.423Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261310:060-531-400": {
       "APN": "060-531-400",
@@ -15602,7 +15614,7 @@
       "mlsNumber": "20261310",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-13T12:29:10.423Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261309:055-151-070": {
       "APN": "055-151-070",
@@ -15651,7 +15663,7 @@
       "mlsNumber": "20261315",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-15T12:09:45.299Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261311:060-571-370": {
       "APN": "060-571-370",
@@ -15675,7 +15687,7 @@
       "mlsNumber": "20261311",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-15T12:09:45.299Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261311:060-571-400": {
       "APN": "060-571-400",
@@ -15699,7 +15711,7 @@
       "mlsNumber": "20261311",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-15T12:09:45.299Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261311:060-571-310": {
       "APN": "060-571-310",
@@ -15723,7 +15735,7 @@
       "mlsNumber": "20261311",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-15T12:09:45.299Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261318:056-141-220": {
       "APN": "056-141-220",
@@ -15747,7 +15759,7 @@
       "mlsNumber": "20261318",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-16T17:09:54.949Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261323:053-591-550": {
       "APN": "053-591-550",
@@ -15771,7 +15783,7 @@
       "mlsNumber": "20261323",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-18T13:18:50.116Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261327:059-154-140": {
       "APN": "059-154-140",
@@ -15795,7 +15807,7 @@
       "mlsNumber": "20261327",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-20T13:25:18.351Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261326:104-320-250": {
       "APN": "104-320-250",
@@ -15819,7 +15831,7 @@
       "mlsNumber": "20261326",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-20T13:25:18.351Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261325:037-400-340": {
       "APN": "037-400-340",
@@ -15843,7 +15855,7 @@
       "mlsNumber": "20261325",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-20T13:25:18.351Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261331:057-750-150": {
       "APN": "057-750-150",
@@ -15886,7 +15898,7 @@
       "parcelMatchSource": "manual override: Zillow parcel number and exact-address point + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -15911,7 +15923,7 @@
       "parcelMatchSource": "manual override: syndication additional APN and adjoining county polygons + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -15936,7 +15948,7 @@
       "parcelMatchSource": "manual override: syndication additional APN and adjoining county polygons + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -15961,7 +15973,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-11-04T12:24:23.205Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -15986,7 +15998,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-11-04T12:24:23.205Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16011,7 +16023,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16036,7 +16048,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16061,7 +16073,7 @@
       "parcelMatchSource": "manual override: Zillow parcel number and exact-address point + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -16086,7 +16098,7 @@
       "parcelMatchSource": "manual override: Zillow parcel number and exact-address point + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -16111,7 +16123,7 @@
       "parcelMatchSource": "manual override: user-approved pair; MLS syndication + Siskiyou County GIS",
       "parcelMatchConfidence": "mixed evidence: 020-040-040 high; 020-010-610 medium (inferred, user approved)",
       "firstSeenAt": "2026-09-03T15:36:23.590Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -16136,7 +16148,7 @@
       "parcelMatchSource": "manual override: user-approved pair; MLS syndication + Siskiyou County GIS",
       "parcelMatchConfidence": "mixed evidence: 020-040-040 high; 020-010-610 medium (inferred, user approved)",
       "firstSeenAt": "2026-09-03T15:36:23.590Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -16213,7 +16225,7 @@
       "parcelMatchSource": "manual override: Redfin public record and county parcel geometry + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -16238,7 +16250,7 @@
       "parcelMatchSource": "manual override: listing parcel map and road context + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16263,7 +16275,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16288,7 +16300,7 @@
       "parcelMatchSource": "manual override: broker Google Earth target and county parcel + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16313,7 +16325,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16338,7 +16350,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16363,7 +16375,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16388,7 +16400,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16413,7 +16425,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16438,7 +16450,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16463,7 +16475,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16488,7 +16500,7 @@
       "parcelMatchSource": "manual override: dimensioned listing map + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16513,7 +16525,7 @@
       "parcelMatchSource": "manual override: IDX flyer additional APN and adjoining county polygons + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16538,7 +16550,7 @@
       "parcelMatchSource": "manual override: IDX flyer additional APN and adjoining county polygons + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16609,7 +16621,7 @@
       "parcelMatchSource": "manual override: Redfin public record + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Building/Land",
@@ -16634,7 +16646,7 @@
       "parcelMatchSource": "manual override: dimensioned listing map + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16659,7 +16671,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16684,7 +16696,7 @@
       "parcelMatchSource": "manual override: IDX flyer additional APNs and parcel geometry + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16709,7 +16721,7 @@
       "parcelMatchSource": "manual override: IDX flyer additional APNs and parcel geometry + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16734,7 +16746,7 @@
       "parcelMatchSource": "manual override: IDX flyer additional APNs and parcel geometry + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16759,7 +16771,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -16784,7 +16796,7 @@
       "parcelMatchSource": "manual override: dimensioned listing map + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16809,7 +16821,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16834,7 +16846,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16859,7 +16871,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16884,7 +16896,7 @@
       "parcelMatchSource": "manual override: IDX description and Forest Service access geometry + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16909,7 +16921,7 @@
       "parcelMatchSource": "manual override: explicit Siskiyou AOR property ID + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16934,7 +16946,7 @@
       "parcelMatchSource": "manual override: dimensioned listing map + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -16959,7 +16971,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -16984,7 +16996,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -17009,7 +17021,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -17034,7 +17046,7 @@
       "parcelMatchSource": "manual override: IDX flyer and CRMLS cross-list acreage + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17059,7 +17071,7 @@
       "parcelMatchSource": "manual override: IDX flyer and CRMLS cross-list acreage + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17084,7 +17096,7 @@
       "parcelMatchSource": "manual override: IDX flyer and CRMLS cross-list acreage + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17124,7 +17136,7 @@
       "kind": "private",
       "mlsNumber": "20260955",
       "title": "626 Acres Yreka Waker/Humbug Rd, Yreka, CA 96097",
-      "price": 295000,
+      "price": 229000,
       "acres": 626,
       "listingDate": "2026-07-24",
       "propertyType": "land",
@@ -17135,7 +17147,7 @@
       "parcelMatchSource": "manual override: Redfin public record + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17160,7 +17172,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17185,7 +17197,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17210,7 +17222,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17235,7 +17247,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17260,7 +17272,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-08-18T17:07:38.722Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17285,7 +17297,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-09-03T15:36:23.590Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -17310,7 +17322,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-09-03T15:36:23.590Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -17335,7 +17347,7 @@
       "parcelMatchSource": "manual override: user-approved pair; MLS broker flyer + Siskiyou County GIS",
       "parcelMatchConfidence": "mixed evidence: 019-050-090 high; 019-050-100 inferred, user approved",
       "firstSeenAt": "2026-09-24T18:30:30.321Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17360,7 +17372,7 @@
       "parcelMatchSource": "manual override: user-approved pair; MLS broker flyer + Siskiyou County GIS",
       "parcelMatchConfidence": "mixed evidence: 019-050-090 high; 019-050-100 inferred, user approved",
       "firstSeenAt": "2026-09-24T18:30:30.321Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17385,7 +17397,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-09-24T18:30:30.321Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17410,7 +17422,7 @@
       "parcelMatchSource": "manual override: IDX flyer additional APN and adjoining county polygons + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-09-28T18:26:43.618Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Building/Land",
@@ -17435,7 +17447,7 @@
       "parcelMatchSource": "manual override: IDX flyer additional APN and adjoining county polygons + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-09-28T18:26:43.618Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Building/Land",
@@ -17460,7 +17472,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-09-28T18:26:43.618Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Building/Land",
@@ -17485,7 +17497,7 @@
       "parcelMatchSource": "manual override: reviewed public listing evidence + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-09-28T18:26:43.618Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Building/Land",
@@ -17510,7 +17522,7 @@
       "parcelMatchSource": "manual override: dimensioned listing map + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-10-01T18:36:56.083Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17535,7 +17547,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-10-11T17:10:54.184Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17560,7 +17572,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-10-11T17:10:54.184Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17585,7 +17597,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-10-11T17:10:54.184Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17610,7 +17622,7 @@
       "parcelMatchSource": "manual override: IDX access description and county acreage and zoning + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-10-18T15:57:42.388Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17635,7 +17647,7 @@
       "parcelMatchSource": "manual override: explicit syndicated APN and broker map + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-10-25T09:18:24.788Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -17667,7 +17679,8 @@
       "beds": 0,
       "baths": 0,
       "sqft": 0,
-      "yearBuilt": 0
+      "yearBuilt": 0,
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20261255:101-321-160": {
       "APN": "101-321-160",
@@ -17692,7 +17705,8 @@
       "beds": 0,
       "baths": 0,
       "sqft": 0,
-      "yearBuilt": 0
+      "yearBuilt": 0,
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20261273:021-590-340": {
       "APN": "021-590-340",
@@ -17710,7 +17724,7 @@
       "parcelMatchSource": "manual override: CRMLS cross-listing + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-11-02T12:45:17.953Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17735,7 +17749,7 @@
       "parcelMatchSource": "manual override: explicit CRMLS cross-listed APN + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-11-06T12:21:15.711Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -17760,7 +17774,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-11-18T13:18:50.116Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17785,7 +17799,7 @@
       "parcelMatchSource": "manual override: MLS description and explicit north APN + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-11-18T13:18:50.116Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17810,7 +17824,7 @@
       "parcelMatchSource": "manual override: MLS description and explicit north APN + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-11-18T13:18:50.116Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Acreage",
@@ -17835,7 +17849,7 @@
       "parcelMatchSource": "MLS syndication parcel number, verified in county parcel GIS",
       "parcelMatchConfidence": "verified; published APN and exact acreage match",
       "firstSeenAt": "2026-11-20T13:25:18.351Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -17860,7 +17874,7 @@
       "parcelMatchSource": "manual override: user-verified listing APN",
       "parcelMatchConfidence": "manually verified",
       "firstSeenAt": "2026-11-20T13:25:18.351Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -17885,7 +17899,7 @@
       "parcelMatchSource": "manual override: numbered assessor map in listing gallery + Siskiyou County GIS",
       "parcelMatchConfidence": "high",
       "firstSeenAt": "2026-11-20T13:25:18.351Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z",
       "disappearanceDateSource": "retained research record",
       "status": "For Sale",
       "propertySubType": "Unimproved Land",
@@ -17941,7 +17955,7 @@
       "mlsNumber": "20260497",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260113:009-380-270": {
       "APN": "009-380-270",
@@ -17965,7 +17979,7 @@
       "mlsNumber": "20260113",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261271:053-221-010": {
       "APN": "053-221-010",
@@ -17989,7 +18003,7 @@
       "mlsNumber": "20261271",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261251:013-210-200": {
       "APN": "013-210-200",
@@ -18013,7 +18027,7 @@
       "mlsNumber": "20261251",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261251:013-040-070": {
       "APN": "013-040-070",
@@ -18037,7 +18051,7 @@
       "mlsNumber": "20261251",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261251:013-210-210": {
       "APN": "013-210-210",
@@ -18061,7 +18075,7 @@
       "mlsNumber": "20261251",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261168:057-332-060": {
       "APN": "057-332-060",
@@ -18085,7 +18099,7 @@
       "mlsNumber": "20261168",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261163:004-440-261": {
       "APN": "004-440-261",
@@ -18109,7 +18123,7 @@
       "mlsNumber": "20261163",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261143:053-203-110": {
       "APN": "053-203-110",
@@ -18158,7 +18172,7 @@
       "mlsNumber": "20261140",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261037:038-280-040": {
       "APN": "038-280-040",
@@ -18182,7 +18196,8 @@
       "mlsNumber": "20261037",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20260144:031-490-190": {
       "APN": "031-490-190",
@@ -18206,7 +18221,7 @@
       "mlsNumber": "20260144",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260947:030-523-060": {
       "APN": "030-523-060",
@@ -18230,7 +18245,7 @@
       "mlsNumber": "20260947",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260931:040-230-120": {
       "APN": "040-230-120",
@@ -18254,7 +18269,7 @@
       "mlsNumber": "20260931",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260898:019-021-160": {
       "APN": "019-021-160",
@@ -18278,7 +18293,7 @@
       "mlsNumber": "20260898",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260870:008-190-580": {
       "APN": "008-190-580",
@@ -18302,7 +18317,7 @@
       "mlsNumber": "20260870",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260870:008-190-650": {
       "APN": "008-190-650",
@@ -18326,7 +18341,7 @@
       "mlsNumber": "20260870",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260870:008-570-380": {
       "APN": "008-570-380",
@@ -18350,7 +18365,7 @@
       "mlsNumber": "20260870",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260870:008-570-390": {
       "APN": "008-570-390",
@@ -18374,7 +18389,7 @@
       "mlsNumber": "20260870",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260870:008-570-400": {
       "APN": "008-570-400",
@@ -18398,7 +18413,7 @@
       "mlsNumber": "20260870",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260870:008-570-410": {
       "APN": "008-570-410",
@@ -18422,7 +18437,7 @@
       "mlsNumber": "20260870",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260860:008-580-070": {
       "APN": "008-580-070",
@@ -18446,7 +18461,7 @@
       "mlsNumber": "20260860",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260860:008-500-020": {
       "APN": "008-500-020",
@@ -18470,7 +18485,7 @@
       "mlsNumber": "20260860",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260754:022-480-180": {
       "APN": "022-480-180",
@@ -18569,7 +18584,7 @@
       "mlsNumber": "20260287",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260085:051-092-050": {
       "APN": "051-092-050",
@@ -18593,7 +18608,7 @@
       "mlsNumber": "20260085",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260085:051-092-040": {
       "APN": "051-092-040",
@@ -18617,7 +18632,7 @@
       "mlsNumber": "20260085",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20251262:024-121-650": {
       "APN": "024-121-650",
@@ -18641,7 +18656,7 @@
       "mlsNumber": "20251262",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261267:061-282-030": {
       "APN": "061-282-030",
@@ -18665,7 +18680,7 @@
       "mlsNumber": "20261267",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261039:053-071-190": {
       "APN": "053-071-190",
@@ -18689,7 +18704,7 @@
       "mlsNumber": "20261039",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20240954:051-243-230": {
       "APN": "051-243-230",
@@ -18713,7 +18728,7 @@
       "mlsNumber": "20240954",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-23T15:08:51.772Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261336:057-473-020": {
       "APN": "057-473-020",
@@ -18762,7 +18777,7 @@
       "mlsNumber": "20260024",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-25T14:46:17.709Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261340:100-061-010": {
       "APN": "100-061-010",
@@ -18786,7 +18801,7 @@
       "mlsNumber": "20261340",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-25T14:46:17.709Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261339:100-061-020": {
       "APN": "100-061-020",
@@ -18810,7 +18825,7 @@
       "mlsNumber": "20261339",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-25T14:46:17.709Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261338:100-111-070": {
       "APN": "100-111-070",
@@ -18834,7 +18849,7 @@
       "mlsNumber": "20261338",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-25T14:46:17.709Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261302:021-170-370": {
       "APN": "021-170-370",
@@ -18883,7 +18898,7 @@
       "mlsNumber": "20261198",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-25T14:46:17.709Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261198:057-571-410": {
       "APN": "057-571-410",
@@ -18907,7 +18922,7 @@
       "mlsNumber": "20261198",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-25T14:46:17.709Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20260956:057-171-040": {
       "APN": "057-171-040",
@@ -18931,7 +18946,7 @@
       "mlsNumber": "20260956",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-25T14:46:17.709Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261343:024-490-260": {
       "APN": "024-490-260",
@@ -18955,7 +18970,7 @@
       "mlsNumber": "20261343",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-28T13:26:28.574Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261342:055-052-020": {
       "APN": "055-052-020",
@@ -18979,7 +18994,7 @@
       "mlsNumber": "20261342",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-28T13:26:28.574Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261341:059-174-040": {
       "APN": "059-174-040",
@@ -19003,7 +19018,7 @@
       "mlsNumber": "20261341",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-11-28T13:26:28.574Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261346:037-100-540": {
       "APN": "037-100-540",
@@ -19027,7 +19042,7 @@
       "mlsNumber": "20261346",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-01T22:57:49.663Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261345:014-680-190": {
       "APN": "014-680-190",
@@ -19051,7 +19066,7 @@
       "mlsNumber": "20261345",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-01T22:57:49.663Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261344:040-400-170": {
       "APN": "040-400-170",
@@ -19075,7 +19090,7 @@
       "mlsNumber": "20261344",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-01T22:57:49.663Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261350:053-750-100": {
       "APN": "053-750-100",
@@ -19099,7 +19114,7 @@
       "mlsNumber": "20261350",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-03T17:19:35.880Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261370:103-090-410": {
       "APN": "103-090-410",
@@ -19123,7 +19138,7 @@
       "mlsNumber": "20261370",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-14T06:02:57.533Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261359:052-171-070": {
       "APN": "052-171-070",
@@ -19147,7 +19162,7 @@
       "mlsNumber": "20261359",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-14T06:02:57.533Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261358:058-022-140": {
       "APN": "058-022-140",
@@ -19171,7 +19186,7 @@
       "mlsNumber": "20261358",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-14T06:02:57.533Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261354:021-252-180": {
       "APN": "021-252-180",
@@ -19195,7 +19210,7 @@
       "mlsNumber": "20261354",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-14T06:02:57.533Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261352:039-230-020": {
       "APN": "039-230-020",
@@ -19219,7 +19234,7 @@
       "mlsNumber": "20261352",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-14T06:02:57.533Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261357:054-061-050": {
       "APN": "054-061-050",
@@ -19243,7 +19258,7 @@
       "mlsNumber": "20261357",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-14T06:02:57.533Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261373:057-064-080": {
       "APN": "057-064-080",
@@ -19267,7 +19282,8 @@
       "mlsNumber": "20261373",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-14T21:23:20.773Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-14T21:23:20.773Z",
+      "disappearedAt": "2026-12-17T11:10:46.181Z"
     },
     "20261372:107-270-070": {
       "APN": "107-270-070",
@@ -19286,12 +19302,12 @@
       "url": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261372/6000-Blancas-Ct-Weed-CA-96094",
       "primaryPhoto": "https://idx-photos-ihouseprd.b-cdn.net/CA-SISKIYOU/20261372/org/000.jpg?width=640",
       "listingSource": "Coldwell Banker Mountain Gate",
-      "parcelMatchSource": "county address point",
-      "parcelMatchConfidence": "",
+      "parcelMatchSource": "persisted MLS linkage: county address point",
+      "parcelMatchConfidence": "programmatic",
       "mlsNumber": "20261372",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-14T21:23:20.773Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     },
     "20261371:061-361-010": {
       "APN": "061-361-010",
@@ -19310,12 +19326,84 @@
       "url": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261371/400-Hiram-Page-Rd-96-Yreka-CA-96097",
       "primaryPhoto": "https://idx-photos-ihouseprd.b-cdn.net/CA-SISKIYOU/20261371/org/000.jpg?width=640",
       "listingSource": "Coldwell Banker Mountain Gate",
-      "parcelMatchSource": "county address point",
-      "parcelMatchConfidence": "",
+      "parcelMatchSource": "persisted MLS linkage: county address point",
+      "parcelMatchConfidence": "programmatic",
       "mlsNumber": "20261371",
       "mlsId": "CA-SISKIYOU",
       "firstSeenAt": "2026-12-14T21:23:20.773Z",
-      "lastSeenAt": "2026-12-14T21:23:20.773Z"
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
+    },
+    "20261381:040-361-090": {
+      "APN": "040-361-090",
+      "kind": "private",
+      "title": "15516 Klamathon Rd., Hornbrook, CA 96044",
+      "price": 85000,
+      "acres": 0.7,
+      "status": "For Sale",
+      "listingDate": "2026-12-12",
+      "propertyType": "house",
+      "propertySubType": "Single Family Home",
+      "beds": 1,
+      "baths": 0,
+      "sqft": 656,
+      "yearBuilt": 1935,
+      "url": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261381/15516-Klamathon-Rd-Hornbrook-CA-96044",
+      "primaryPhoto": "https://idx-photos-ihouseprd.b-cdn.net/CA-SISKIYOU/20261381/org/000.jpg?width=640",
+      "listingSource": "Coldwell Banker Mountain Gate",
+      "parcelMatchSource": "county address point",
+      "parcelMatchConfidence": "",
+      "mlsNumber": "20261381",
+      "mlsId": "CA-SISKIYOU",
+      "firstSeenAt": "2026-12-17T11:10:46.181Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
+    },
+    "20261379:006-150-050": {
+      "APN": "006-150-050",
+      "kind": "private",
+      "title": "511 Dutch Creek, Yreka, CA 96097",
+      "price": 329999,
+      "acres": 9.41,
+      "status": "For Sale",
+      "listingDate": "2026-12-15",
+      "propertyType": "house",
+      "propertySubType": "Single Family Home",
+      "beds": 2,
+      "baths": 0,
+      "sqft": 1336,
+      "yearBuilt": 0,
+      "url": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261379/511-Dutch-Creek-Yreka-CA-96097",
+      "primaryPhoto": "https://idx-photos-ihouseprd.b-cdn.net/CA-SISKIYOU/20261379/org/000.jpg?width=640",
+      "listingSource": "Coldwell Banker Mountain Gate",
+      "parcelMatchSource": "county address point",
+      "parcelMatchConfidence": "",
+      "mlsNumber": "20261379",
+      "mlsId": "CA-SISKIYOU",
+      "firstSeenAt": "2026-12-17T11:10:46.181Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
+    },
+    "20261378:004-150-450": {
+      "APN": "004-150-450",
+      "kind": "private",
+      "title": "12905 York, Montague, CA 96064",
+      "price": 198000,
+      "acres": 80,
+      "status": "For Sale",
+      "listingDate": "2026-12-15",
+      "propertyType": "house",
+      "propertySubType": "Single Family Home",
+      "beds": 3,
+      "baths": 0,
+      "sqft": 1560,
+      "yearBuilt": 1979,
+      "url": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261378/12905-York-Montague-CA-96064",
+      "primaryPhoto": "https://idx-photos-ihouseprd.b-cdn.net/CA-SISKIYOU/20261378/org/000.jpg?width=640",
+      "listingSource": "Coldwell Banker Mountain Gate",
+      "parcelMatchSource": "county address point",
+      "parcelMatchConfidence": "",
+      "mlsNumber": "20261378",
+      "mlsId": "CA-SISKIYOU",
+      "firstSeenAt": "2026-12-17T11:10:46.181Z",
+      "lastSeenAt": "2026-12-17T11:10:46.181Z"
     }
   }
 }
