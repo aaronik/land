@@ -11,8 +11,8 @@
   <!-- Cloudflare Web Analytics -->
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"bf1755097209498fa6a1d29fad38e071"}'></script>
   <!-- End Cloudflare Web Analytics -->
-  <script type="module" crossorigin src="/assets/index-CEhD48nR.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-D7CaUvcV.css">
+  <script type="module" crossorigin src="/assets/index-ChvY_mQB.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CazerZpW.css">
 </head>
 <body>
   <header class="masthead">
@@ -117,6 +117,16 @@
         <label><input type="checkbox" data-map-layer="land-cover"><i class="swatch land-cover-overlay"></i>Vegetation &amp; land cover (2024)</label>
         <div class="layer-key" data-layer-key="land-cover" aria-label="Vegetation and land cover legend"><span><i style="--key-color:#238b45"></i>Forest</span><span><i style="--key-color:#b4a468"></i>Shrub / scrub</span><span><i style="--key-color:#d6ce82"></i>Grassland / herbaceous</span><span><i style="--key-color:#5c8291"></i>Woody / herbaceous wetland</span><span><i style="--key-color:#4473a4"></i>Open water</span><span><i style="--key-color:#b6a883"></i>Pasture / cropland</span><span><i style="--key-color:#d4aca4"></i>Developed / barren</span><span>USGS/MRLC Annual NLCD 2024, ~30 m pixels. Broad land-cover classes (colors are illustrative); Alt/Option-click the map for the class at a point. Waterway edges and small riparian corridors may be missed. This is not a plant or animal inventory, a wetland delineation, or proof of species presence.</span></div>
         <h3 class="layer-group-heading">Hazards & history</h3>
+        <label><input type="checkbox" data-map-layer="pesticide-use"><i class="swatch pesticide-use-overlay"></i>Reported pesticide use</label>
+        <div class="layer-key pesticide-use-key" data-layer-key="pesticide-use" aria-label="Reported pesticide use filters and information">
+          <label for="pesticide-year">Reporting year</label>
+          <select id="pesticide-year" disabled><option value="" selected>All available years</option></select>
+          <label for="pesticide-ingredient">Active ingredient</label>
+          <select id="pesticide-ingredient" disabled><option value="" selected>All ingredients</option></select>
+          <p id="pesticide-status" role="status"></p>
+          <p>Click an orange survey section for reports. Shading means use was reported somewhere within the roughly one-square-mile section, not that the whole section or any particular parcel was treated or that contamination was measured. A blank section does not mean no use.</p>
+          <p>Includes mappable production-agriculture reports only; many roadside, federal forestry, and residential uses are not shown. <a href="https://www.cdpr.ca.gov/pesticide-use-in-california/pesticide-use-reporting/" target="_blank" rel="noopener noreferrer">California DPR records</a> · <a href="https://spraydays.cdpr.ca.gov/Map/GetMap" target="_blank" rel="noopener noreferrer">Upcoming notices (SprayDays)</a></p>
+        </div>
         <label><input type="checkbox" data-map-layer="fatal-traffic-crashes"><i class="swatch fatal-traffic-crashes-overlay"></i>Fatal traffic crashes (2015–2024)</label>
         <div class="layer-key" data-layer-key="fatal-traffic-crashes" aria-label="Fatal traffic crash information"><span>Recorded fatal motor-vehicle crashes in Siskiyou County, 2015–2024 (2024 initial release; prior years final). One marker per crash, not per death; click for date and road. Locations may be approximate or revised. These past crashes are not a ranking of dangerous intersections or a measure of traffic exposure; absence of a dot does not mean a road is safe. Not all traffic collisions are shown.</span></div>
         <label><input type="checkbox" data-map-layer="fire-hazard"><i class="swatch fire-overlay"></i>Fire hazard</label>
