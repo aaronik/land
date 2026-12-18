@@ -103,6 +103,15 @@ h2, label { display: block; margin: 0 0 10px; font-size: 12px; font-weight: 850;
 .swatch.power-plants-overlay { background: #ffd357; border: 2px solid #3b2d12; border-radius: 50%; }
 .swatch.ifr-routes-overlay { background: repeating-linear-gradient(90deg, #d0acff 0 4px, transparent 4px 6px); border: 1px solid #46305d; }
 .swatch.transmission-lines-overlay { background: #e6b94f; border: 2px solid #342b17; }
+.swatch.pesticide-use-overlay { background: rgba(222,126,34,.32); border: 2px solid #9c4c11; }
+.legend .pesticide-use-key label { font-size: 11px; font-weight: 600; margin: 4px 0 0; }
+.pesticide-use-key select { min-width: 0; width: 100%; font: inherit; padding: 4px; }
+.pesticide-use-key p { margin: 4px 0; }
+.pesticide-popup .maplibregl-popup-content { padding: 12px 18px; max-height: min(55dvh, 400px); overflow: auto; color: var(--ink); }
+.pesticide-popup h3 { margin: 0 14px 6px 0; }
+.pesticide-popup p { margin: 6px 0; }
+.pesticide-popup ul { list-style: none; margin: 8px 0; padding: 0; }
+.pesticide-popup li { border-top: 1px solid var(--line); padding: 6px 0; }
 .swatch.utility-electric-overlay { background: rgba(178,109,19,.22); border: 2px solid #b26d13; }
 .swatch.utility-water-overlay { background: rgba(19,108,175,.25); border: 2px solid #136caf; }
 .swatch.utility-sewer-district-overlay { background: rgba(141,58,150,.2); border: 2px dashed #8d3a96; }

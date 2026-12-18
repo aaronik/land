@@ -19,6 +19,7 @@ import { initializeMobileSheet, resetFilterControl } from './state/ui.js';
 import { updateUrlParameter } from './state/url.js';
 import { LEGEND_QUERY_LAYERS, legendMatches, queryLegendFeatures, queryParcelWaterFeatures, updateLegendHighlights } from './ui/legend-highlights.js';
 import { buildSoilLegend, updateSoilLegendValues } from './ui/soil-legend.js';
+import { createPesticideUse, PESTICIDE_LAYER_ID } from './map/pesticide-use.js';
 import { SEPTIC_LAYER_ID, septicPopupHtml } from './map/septic-screening.js';
 
 const COLORS = { 'private-land': '#42d7a6', 'private-home': '#7653b5', 'private-commercial': '#1684bc', 'previous-listing': '#55768d', 'public-land': '#ff9d4d', 'public-home': '#b94b18', 'tax-delinquent': '#c43c78' };
@@ -297,6 +298,7 @@ function clearSelectedParcel() {
   document.querySelector('#details').innerHTML = '<h3>No parcel selected</h3>';
 }
 const utilityEvidence = createUtilities({ map, Popup: maplibregl.Popup, dataUrl: assetUrl('data/utility-evidence.geojson'), parcelsQueryUrl: PARCELS_QUERY_URL });
+const pesticideUse = createPesticideUse({ map, Popup: maplibregl.Popup, dataUrl: assetUrl('data/pesticide-use.json') });
 const parcelDetails = createParcelDetails({
   detailsElement: document.querySelector('#details'),
   updateParcelUtilities: utilityEvidence.updateParcel,
@@ -563,6 +565,7 @@ function toggleLayer(id, visibleValue) {
     wetlands: ['wetlands'],
     'critical-habitat': ['critical-habitat-final', 'critical-habitat-proposed'],
     farmland: ['farmland'],
+    [PESTICIDE_LAYER_ID]: [PESTICIDE_LAYER_ID, `${PESTICIDE_LAYER_ID}-outline`],
     'rcra-sites': ['rcra-sites'],
     'cell-coverage': ['cell-att', 'cell-tmobile', 'cell-verizon'],
     pct: ['pct-casing', 'pct', 'pct-markers'],
@@ -572,6 +575,7 @@ function toggleLayer(id, visibleValue) {
   };
   const layerIds = UTILITY_LAYER_GROUPS[id] || groupedLayers[id] || [id];
   if (UTILITY_LAYER_GROUPS[id]) utilityEvidence.showLayer(visibleValue);
+  if (id === PESTICIDE_LAYER_ID && map.getLayer(id)) pesticideUse.show(visibleValue);
   if (id === 'webcams' && !visibleValue) webcamViewer.close();
   if (id === 'soils' && !visibleValue) clickedSoil = null;
   for (const layerId of layerIds) if (map.getLayer(layerId)) map.setLayoutProperty(layerId, 'visibility', visibleValue ? 'visible' : 'none');
@@ -618,6 +622,7 @@ function initializeMapLayers() {
   try {
     installMapSourcesAndLayers({ map, addPmtilesSource, COLORS, ZONING_FILL_COLOR, contourDemSource, municipalZoningUrl: assetUrl('data/raw/municipal_zoning.geojson') });
   utilityEvidence.install();
+  pesticideUse.install();
   let landCoverClickSerial = 0;
   map.on('click', async event => {
     const clickSerial = ++landCoverClickSerial;
@@ -640,7 +645,12 @@ function initializeMapLayers() {
     const parcelHit = polygonHits.find(hit => hit.layer.id === 'sale-fill') || polygonHits.find(hit => hit.layer.id === 'parcel-fill');
     const inspectOverlay = event.originalEvent?.altKey;
     const utilityHit = utilityEvidence.inspect(event, inspectOverlay || !parcelHit, !markerHits.length || inspectOverlay);
-    const septicHit = !utilityHit && !markerHits.length && !lineHits.length && map.getLayoutProperty(SEPTIC_LAYER_ID, 'visibility') === 'visible'
+    const pesticideHit = pesticideUse.inspect(event, !utilityHit && !markerHits.length && !lineHits.length);
+    if (pesticideHit && (inspectOverlay || !parcelHit)) {
+      septicPopup.remove();
+      return;
+    }
+    const septicHit = !pesticideHit && !utilityHit && !markerHits.length && !lineHits.length && map.getLayoutProperty(SEPTIC_LAYER_ID, 'visibility') === 'visible'
       ? map.queryRenderedFeatures(event.point, { layers: [SEPTIC_LAYER_ID] })[0] : null;
     if (septicHit) septicPopup.setLngLat(event.lngLat).setHTML(septicPopupHtml(septicHit.properties)).addTo(map);
     else septicPopup.remove();
@@ -835,7 +845,7 @@ function initializeMapLayers() {
     }
     selectParcel(props, null, event.lngLat);
   });
-  for (const id of ['webcams', 'surveillance', 'fatal-traffic-crashes', 'ifr-routes-low', 'ifr-routes-high', 'bridges', 'power-plants', 'landslide-footprints-fill', 'landslide-footprints-locators', 'landslides', 'dams', 'transmission-lines', 'geology', 'soils', SEPTIC_LAYER_ID, 'critical-habitat-final', 'critical-habitat-proposed', 'wildfire-perimeters-fill', 'recent-wildfire-perimeters-fill', 'springs', 'groundwater-wells', 'groundwater-monitoring', 'rcra-sites', 'parcel-fill', 'sale-fill', 'sale-markers', 'unmapped-markers']) {
+  for (const id of ['webcams', 'surveillance', 'fatal-traffic-crashes', 'ifr-routes-low', 'ifr-routes-high', 'bridges', 'power-plants', 'landslide-footprints-fill', 'landslide-footprints-locators', 'landslides', 'dams', 'transmission-lines', 'geology', 'soils', SEPTIC_LAYER_ID, PESTICIDE_LAYER_ID, 'critical-habitat-final', 'critical-habitat-proposed', 'wildfire-perimeters-fill', 'recent-wildfire-perimeters-fill', 'springs', 'groundwater-wells', 'groundwater-monitoring', 'rcra-sites', 'parcel-fill', 'sale-fill', 'sale-markers', 'unmapped-markers']) {
     map.on('mouseenter', id, () => { map.getCanvas().style.cursor = 'pointer'; });
     map.on('mouseleave', id, () => { map.getCanvas().style.cursor = ''; });
   }
@@ -968,6 +978,7 @@ mapLayerInputs.forEach(input => input.addEventListener('change', () => {
 }));
 document.querySelector('#reset-map-layers').addEventListener('click', () => {
   polygonDrawControl.resetDisplay();
+  pesticideUse.reset();
   for (const input of mapLayerInputs) input.checked = defaultMapLayerVisibility[input.dataset.mapLayer];
   for (const input of listingTypeInputs) input.checked = defaultListingTypeVisibility[input.value];
   minimumAcreageInput.value = minimumAcreageInput.defaultValue;
