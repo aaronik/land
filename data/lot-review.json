@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-17T11:10:46.181Z",
-  "count": 197,
+  "generatedAt": "2026-12-19T10:15:12.519Z",
+  "count": 198,
   "listings": [
+    {
+      "mlsNumber": "20261384",
+      "title": "Lot 6 Old Stage Loop, Mount Shasta, CA 96067",
+      "acres": 5.2,
+      "latLng": [
+        41.314631,
+        -122.336335
+      ],
+      "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261384/Lot-6-Old-Stage-Loop-Mount-Shasta-CA-96067",
+      "assessorSearch": "https://assr.parcelquest.com/impl/SISASSR",
+      "status": "needs assessor-map confirmation"
+    },
     {
       "mlsNumber": "20261374",
       "title": "Lot 687 Wolverine, Montague, CA 96064",
