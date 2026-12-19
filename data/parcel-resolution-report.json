@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T11:10:46.181Z",
+  "generatedAt": "2026-12-19T10:15:12.519Z",
   "resolver": "subdivision-lot-sequence-v3",
-  "evaluatedGroups": 76,
+  "evaluatedGroups": 77,
   "mappedListings": 0,
   "establishedModels": [],
   "groups": [
@@ -157,6 +157,18 @@
       "status": "unresolved",
       "reason": "no unique corroborated APN sequence",
       "model": null,
+      "assignments": []
+    },
+    {
+      "latLng": [
+        41.314631,
+        -122.336335
+      ],
+      "mlsNumbers": [
+        "20261384"
+      ],
+      "status": "unresolved_singleton",
+      "reason": "no candidate in an established APN sequence",
       "assignments": []
     },
     {
