@@ -1,7 +1,31 @@
 {
-  "generatedAt": "2026-12-22T11:56:14.481Z",
+  "generatedAt": "2026-12-24T11:50:09.564Z",
   "count": 197,
   "listings": [
+    {
+      "mlsNumber": "20261395",
+      "title": "Paradise Lots 45 & 46, Dorris, CA 96023",
+      "acres": 4.76,
+      "latLng": [
+        41.961841280532475,
+        -121.92833430129481
+      ],
+      "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261395/Paradise-Lots-45-46-Dorris-CA-96023",
+      "assessorSearch": "https://assr.parcelquest.com/impl/SISASSR",
+      "status": "needs assessor-map confirmation"
+    },
+    {
+      "mlsNumber": "20261392",
+      "title": "Ponderosa Lot 90, Dorris, CA 96023",
+      "acres": 2.6,
+      "latLng": [
+        41.9980312007508,
+        -121.96168398150157
+      ],
+      "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261392/Ponderosa-Lot-90-Dorris-CA-96023",
+      "assessorSearch": "https://assr.parcelquest.com/impl/SISASSR",
+      "status": "needs assessor-map confirmation"
+    },
     {
       "mlsNumber": "20261384",
       "title": "Lot 6 Old Stage Loop, Mount Shasta, CA 96067",
@@ -699,18 +723,6 @@
       "status": "needs assessor-map confirmation"
     },
     {
-      "mlsNumber": "20250546",
-      "title": "Unit 1 Lot 104 Lake Shastina Dr, Weed, CA 96094",
-      "acres": 0.23,
-      "latLng": [
-        41.525169566233316,
-        -122.37377923853647
-      ],
-      "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20250546/Unit-1-Lot-104-Lake-Shastina-Dr-Weed-CA-96094",
-      "assessorSearch": "https://assr.parcelquest.com/impl/SISASSR",
-      "status": "needs assessor-map confirmation"
-    },
-    {
       "mlsNumber": "20260648",
       "title": "Unit 3- Lot 13 Scott River Rd, Scott Bar, CA 96085",
       "acres": 1.2,
@@ -1271,18 +1283,6 @@
         -122.38200017689633
       ],
       "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20260239/Unit-4-lot-202-Rainbow-Dr-Weed-CA-96094",
-      "assessorSearch": "https://assr.parcelquest.com/impl/SISASSR",
-      "status": "needs assessor-map confirmation"
-    },
-    {
-      "mlsNumber": "20260236",
-      "title": "Lot 70 Jade Ave, Montague, CA 96064",
-      "acres": 2.5,
-      "latLng": [
-        41.656898,
-        -122.388661
-      ],
-      "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20260236/Lot-70-Jade-Ave-Montague-CA-96064",
       "assessorSearch": "https://assr.parcelquest.com/impl/SISASSR",
       "status": "needs assessor-map confirmation"
     },
