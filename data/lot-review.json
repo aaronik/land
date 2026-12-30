@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-27T11:22:12.837Z",
-  "count": 197,
+  "generatedAt": "2026-12-30T12:07:35.839Z",
+  "count": 198,
   "listings": [
+    {
+      "mlsNumber": "20261397",
+      "title": "Lot 575 Hare St., Hornbrook, CA 96044",
+      "acres": 4.6,
+      "latLng": [
+        41.891814757000795,
+        -122.43008328200155
+      ],
+      "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20261397/Lot-575-Hare-St-Hornbrook-CA-96044",
+      "assessorSearch": "https://assr.parcelquest.com/impl/SISASSR",
+      "status": "needs assessor-map confirmation"
+    },
     {
       "mlsNumber": "20261395",
       "title": "Paradise Lots 45 & 46, Dorris, CA 96023",
@@ -1216,13 +1228,13 @@
     },
     {
       "mlsNumber": "20260256",
-      "title": "Unit 5-2 Lot 97 Rainbow Drice, Weed, CA 96094",
+      "title": "Unit 5-2 Lot 97 Rainbow Drive, Weed, CA 96094",
       "acres": 0.34,
       "latLng": [
-        41.507137245609464,
-        -122.38013945189289
+        41.512246583842874,
+        -122.38200017689633
       ],
-      "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20260256/Unit-5-2-Lot-97-Rainbow-Drice-Weed-CA-96094",
+      "listingUrl": "https://www.realtymtshasta.com/idx/listing/CA-SISKIYOU/20260256/Unit-5-2-Lot-97-Rainbow-Drive-Weed-CA-96094",
       "assessorSearch": "https://assr.parcelquest.com/impl/SISASSR",
       "status": "needs assessor-map confirmation"
     },
